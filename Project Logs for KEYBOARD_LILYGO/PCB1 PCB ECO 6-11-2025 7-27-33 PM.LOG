@@ -1,0 +1,104 @@
+Added Component: Designator=*19(LED_SK6812)
+Added Component: Designator=*20(LED_SK6812)
+Added Component: Designator=*21(LED_SK6812)
+Added Component: Designator=*22(LED_SK6812)
+Added Component: Designator=*23(LED_SK6812)
+Added Component: Designator=*24(LED_SK6812)
+Added Component: Designator=*25(LED_SK6812)
+Added Component: Designator=*26(LED_SK6812)
+Added Component: Designator=*27(LED_SK6812)
+Added Component: Designator=*28(LED_SK6812)
+Added Component: Designator=*29(LED_SK6812)
+Added Component: Designator=*30(LED_SK6812)
+Added Component: Designator=*31(LED_SK6812)
+Added Component: Designator=*32(LED_SK6812)
+Added Component: Designator=*33(LED_SK6812)
+Added Component: Designator=*34(LED_SK6812)
+Added Component: Designator=*(USB_Type_C)
+Added Component: Designator=U3(SN74LVT34DBVR)
+Added Pin To Net: NetName=VCC Pin=*19-1
+Added Pin To Net: NetName=GND Pin=*19-3
+Added Pin To Net: NetName=VCC Pin=*20-1
+Added Pin To Net: NetName=GND Pin=*20-3
+Added Pin To Net: NetName=VCC Pin=*21-1
+Added Pin To Net: NetName=GND Pin=*21-3
+Added Pin To Net: NetName=VCC Pin=*22-1
+Added Pin To Net: NetName=GND Pin=*22-3
+Added Pin To Net: NetName=VCC Pin=*23-1
+Added Pin To Net: NetName=GND Pin=*23-3
+Added Pin To Net: NetName=VCC Pin=*24-1
+Added Pin To Net: NetName=GND Pin=*24-3
+Added Pin To Net: NetName=VCC Pin=*25-1
+Added Pin To Net: NetName=GND Pin=*25-3
+Added Pin To Net: NetName=VCC Pin=*26-1
+Added Pin To Net: NetName=GND Pin=*26-3
+Added Pin To Net: NetName=VCC Pin=*27-1
+Added Pin To Net: NetName=GND Pin=*27-3
+Added Pin To Net: NetName=VCC Pin=*28-1
+Added Pin To Net: NetName=GND Pin=*28-3
+Added Pin To Net: NetName=VCC Pin=*29-1
+Added Pin To Net: NetName=GND Pin=*29-3
+Added Pin To Net: NetName=VCC Pin=*30-1
+Added Pin To Net: NetName=GND Pin=*30-3
+Added Pin To Net: NetName=VCC Pin=*31-1
+Added Pin To Net: NetName=GND Pin=*31-3
+Added Pin To Net: NetName=VCC Pin=*32-1
+Added Pin To Net: NetName=GND Pin=*32-3
+Added Pin To Net: NetName=VCC Pin=*33-1
+Added Pin To Net: NetName=GND Pin=*33-3
+Added Pin To Net: NetName=VCC Pin=*34-1
+Added Pin To Net: NetName=GND Pin=*34-3
+Added Pin To Net: NetName=Net*19_2 Pin=*19-2
+Added Pin To Net: NetName=Net*19_2 Pin=*20-4
+Added Net: Name=Net*19_2
+Added Pin To Net: NetName=Net*20_2 Pin=*20-2
+Added Pin To Net: NetName=Net*20_2 Pin=*21-4
+Added Net: Name=Net*20_2
+Added Pin To Net: NetName=Net*21_2 Pin=*21-2
+Added Pin To Net: NetName=Net*21_2 Pin=*22-4
+Added Net: Name=Net*21_2
+Added Pin To Net: NetName=Net*22_2 Pin=*22-2
+Added Pin To Net: NetName=Net*22_2 Pin=*23-4
+Added Net: Name=Net*22_2
+Added Pin To Net: NetName=Net*23_2 Pin=*23-2
+Added Pin To Net: NetName=Net*23_2 Pin=*24-4
+Added Net: Name=Net*23_2
+Added Pin To Net: NetName=Net*24_2 Pin=*24-2
+Added Pin To Net: NetName=Net*24_2 Pin=*25-4
+Added Net: Name=Net*24_2
+Added Pin To Net: NetName=Net*25_2 Pin=*25-2
+Added Pin To Net: NetName=Net*25_2 Pin=*26-4
+Added Net: Name=Net*25_2
+Added Pin To Net: NetName=Net*26_2 Pin=*26-2
+Added Pin To Net: NetName=Net*26_2 Pin=*27-4
+Added Net: Name=Net*26_2
+Added Pin To Net: NetName=Net*27_2 Pin=*27-2
+Added Pin To Net: NetName=Net*27_2 Pin=*28-4
+Added Net: Name=Net*27_2
+Added Pin To Net: NetName=Net*28_2 Pin=*28-2
+Added Pin To Net: NetName=Net*28_2 Pin=*29-4
+Added Net: Name=Net*28_2
+Added Pin To Net: NetName=Net*29_2 Pin=*29-2
+Added Pin To Net: NetName=Net*29_2 Pin=*30-4
+Added Net: Name=Net*29_2
+Added Pin To Net: NetName=Net*30_2 Pin=*30-2
+Added Pin To Net: NetName=Net*30_2 Pin=*31-4
+Added Net: Name=Net*30_2
+Added Pin To Net: NetName=Net*31_2 Pin=*31-2
+Added Pin To Net: NetName=Net*31_2 Pin=*32-4
+Added Net: Name=Net*31_2
+Added Pin To Net: NetName=Net*32_2 Pin=*32-2
+Added Pin To Net: NetName=Net*32_2 Pin=*33-4
+Added Net: Name=Net*32_2
+Added Pin To Net: NetName=Net*33_2 Pin=*33-2
+Added Pin To Net: NetName=Net*33_2 Pin=*34-4
+Added Net: Name=Net*33_2
+Added Pin To Net: NetName=NetU2_2 Pin=U2-2
+Added Pin To Net: NetName=NetU2_2 Pin=U2-3
+Added Pin To Net: NetName=NetU2_2 Pin=U2-21
+Added Net: Name=NetU2_2
+Change Class Name : Old Net Name=Sheet1 New Net Name=MCU
+Change Class Name : Old Net Name=Sheet2 New Net Name=SWITCH_KEY
+Added Class: Name=LED
+Added Member To Class: ClassName=MCU Member=Component * USB_Type_C
+Added Member To Class: ClassName=MCU Member=Component U3 SN74LVT34DBVR

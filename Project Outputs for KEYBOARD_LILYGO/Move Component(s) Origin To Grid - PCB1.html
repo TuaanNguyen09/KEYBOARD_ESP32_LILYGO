@@ -1,0 +1,587 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 { 
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body { 
+			font-family : segoe ui;
+		}
+
+		td, th {  
+			padding: 0.5em;
+			text-align : left;
+		}
+		th { 
+			background-color : #EEEEEE;
+		
+		}
+		th.column1, td.column1 { 
+			width : 50%; 
+		}
+
+        th.column2, td.column2 {
+            width : 25%;
+        }
+
+		table { 
+			width : 100%; 
+            font-size: 0.9em;
+		}
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 5em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error { 
+			color : red;
+			font-weight : bold;
+		}	
+		tr.onmouseout_odd { 
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+			
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);		
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {	
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}	
+	</script><title>Move Component(s) Origin to Grid</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://C:\Users\Public\Documents\Altium\AD24\Templates\AD_logo.png
+		"><a href="dxpprocess://Client:SetupPreferences?Server=PCB|PageName=Reports" class="customize"><acronym title="dxpprocess://Client:SetupPreferences?Server=PCB|PageName=Reports">customize</acronym></a><h1>Move Component(s) Origin to Grid</h1>
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">6/20/2025</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">3:26:35 PM</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:00</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc" class="file"><acronym title="C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc">C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc</acronym></a></td>
+</tr>
+</table><a name="ID2YIAOX3XF10MN2GGBBIVBKIL1O5WYIA5UQIPTZKJASBOF0GZJLHN"><h2>Components Origin</h2></a><a name="IDSVCT4NFG151YRECIXJ1KI45XBY1QPRHZ1GT2LJN2FQEKB5PS1ZH"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="warning"></th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1196.444mil|Location2.X=1330.944mil|Location1.Y=4235.094mil|Location2.Y=4442.094mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1196.444mil|Location2.X=1330.944mil|Location1.Y=4235.094mil|Location2.Y=4442.094mil|Absolute=True">Small Component J1-Jumper 2 (6.65mm,98.465mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1460.062mil|Location2.X=1654.566mil|Location1.Y=3831.575mil|Location2.Y=3930.29mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1460.062mil|Location2.X=1654.566mil|Location1.Y=3831.575mil|Location2.Y=3930.29mil|Absolute=True">SMT Small Component Cx8-47uF (13.13mm,88.22mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5693.145mil|Location2.X=5786.94mil|Location1.Y=956.414mil|Location2.Y=1162.385mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5693.145mil|Location2.X=5786.94mil|Location1.Y=956.414mil|Location2.Y=1162.385mil|Absolute=True">SMT Small Component R19-10K (120mm,16.964mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5704.169mil|Location2.X=5797.964mil|Location1.Y=1706.362mil|Location2.Y=1911.991mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5704.169mil|Location2.X=5797.964mil|Location1.Y=1706.362mil|Location2.Y=1911.991mil|Absolute=True">SMT Small Component R18-10K (120.31mm,36.013mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5319.129mil|Location2.X=5412.925mil|Location1.Y=2456.358mil|Location2.Y=2662.385mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5319.129mil|Location2.X=5412.925mil|Location1.Y=2456.358mil|Location2.Y=2662.385mil|Absolute=True">SMT Small Component R17-10K (110.65mm,55.063mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5134.877mil|Location2.X=5228.673mil|Location1.Y=3206.358mil|Location2.Y=3412.779mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5134.877mil|Location2.X=5228.673mil|Location1.Y=3206.358mil|Location2.Y=3412.779mil|Absolute=True">SMT Small Component R16-10K (105.81mm,74.113mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1480.641mil|Location2.X=1554.282mil|Location1.Y=4439.245mil|Location2.Y=4644.96mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1480.641mil|Location2.X=1554.282mil|Location1.Y=4439.245mil|Location2.Y=4644.96mil|Absolute=True">SMT Small Component R7-470 (12.78mm,106.64mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4495.669mil|Location2.X=4567.669mil|Location1.Y=4560.666mil|Location2.Y=4797.898mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4495.669mil|Location2.X=4567.669mil|Location1.Y=4560.666mil|Location2.Y=4797.898mil|Absolute=True">SMT Small Component R5-330 (89.32mm,108.264mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1368.638mil|Location2.X=1467.353mil|Location1.Y=4451.843mil|Location2.Y=4645.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1368.638mil|Location2.X=1467.353mil|Location1.Y=4451.843mil|Location2.Y=4645.59mil|Absolute=True">SMT Small Component Cx3-100nF (10.21mm,105.691mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1250.528mil|Location2.X=1349.243mil|Location1.Y=4451.056mil|Location2.Y=4645.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1250.528mil|Location2.X=1349.243mil|Location1.Y=4451.056mil|Location2.Y=4645.59mil|Absolute=True">SMT Small Component Cx2-100nF (7.27mm,105.691mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1160.166mil|Location2.X=1284.598mil|Location1.Y=3598.196mil|Location2.Y=3743.196mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1160.166mil|Location2.X=1284.598mil|Location1.Y=3598.196mil|Location2.Y=3743.196mil|Absolute=True">SMT Small Component R15-1K (5.93mm,82.77mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1021.346mil|Location2.X=1232.024mil|Location1.Y=3457.657mil|Location2.Y=3551.452mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1021.346mil|Location2.X=1232.024mil|Location1.Y=3457.657mil|Location2.Y=3551.452mil|Absolute=True">SMT Small Component R14-330 (4.62mm,78.67mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1309.378mil|Location2.X=1433.024mil|Location1.Y=3598.984mil|Location2.Y=3743.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1309.378mil|Location2.X=1433.024mil|Location1.Y=3598.984mil|Location2.Y=3743.984mil|Absolute=True">SMT Small Component R13-3K (9.7mm,82.79mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=977.882mil|Location2.X=1174.748mil|Location1.Y=3975.374mil|Location2.Y=4069.169mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=977.882mil|Location2.X=1174.748mil|Location1.Y=3975.374mil|Location2.Y=4069.169mil|Absolute=True">SMT Small Component R12-10K (2.2mm,91.69mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=900.033mil|Location2.X=983.989mil|Location1.Y=4409.188mil|Location2.Y=4620.259mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=900.033mil|Location2.X=983.989mil|Location1.Y=4409.188mil|Location2.Y=4620.259mil|Absolute=True">SMT Small Component R11-1.2k (-1.92mm,102.404mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=888.118mil|Location2.X=1099.369mil|Location1.Y=4221.437mil|Location2.Y=4315.232mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=888.118mil|Location2.X=1099.369mil|Location1.Y=4221.437mil|Location2.Y=4315.232mil|Absolute=True">SMT Small Component R10-10K (-1.01mm,97.96mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1687.794mil|Location2.X=1759.794mil|Location1.Y=4779.418mil|Location2.Y=4984.594mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1687.794mil|Location2.X=1759.794mil|Location1.Y=4779.418mil|Location2.Y=4984.594mil|Absolute=True">SMT Small Component R9-1k (18mm,115.267mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2200.212mil|Location2.X=2272.212mil|Location1.Y=3779.268mil|Location2.Y=3987.975mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2200.212mil|Location2.X=2272.212mil|Location1.Y=3779.268mil|Location2.Y=3987.975mil|Absolute=True">SMT Small Component R8-10k (30.99mm,86.404mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2057.267mil|Location2.X=2192.701mil|Location1.Y=3770.715mil|Location2.Y=3946.243mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2057.267mil|Location2.X=2192.701mil|Location1.Y=3770.715mil|Location2.Y=3946.243mil|Absolute=True">SMT Small Component Q1-SI2301BDS-T1-GE3 (28.178mm,86.869mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1766.036mil|Location2.X=1840.036mil|Location1.Y=4836.562mil|Location2.Y=4984.594mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1766.036mil|Location2.X=1840.036mil|Location1.Y=4836.562mil|Location2.Y=4984.594mil|Absolute=True">SMT Small Component LED2-LED (20mm,115.406mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1923.514mil|Location2.X=1997.514mil|Location1.Y=4836.562mil|Location2.Y=4984.594mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1923.514mil|Location2.X=1997.514mil|Location1.Y=4836.562mil|Location2.Y=4984.594mil|Absolute=True">SMT Small Component LED1-LED (24mm,115.406mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=909.727mil|Location2.X=1189.255mil|Location1.Y=3619.122mil|Location2.Y=3977.39mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=909.727mil|Location2.X=1189.255mil|Location1.Y=3619.122mil|Location2.Y=3977.39mil|Absolute=True">SMT Small Component INDT1-47uH / 0630 (0.86mm,86.01mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1171.583mil|Location2.X=1430.398mil|Location1.Y=3760.658mil|Location2.Y=4082.901mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1171.583mil|Location2.X=1430.398mil|Location1.Y=3760.658mil|Location2.Y=4082.901mil|Absolute=True">SOIC Component IC2-Boost XL6007E1 (7.81mm,88.79mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=985.91mil|Location2.X=1249.448mil|Location1.Y=4339.5mil|Location2.Y=4669.421mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=985.91mil|Location2.X=1249.448mil|Location1.Y=4339.5mil|Location2.Y=4669.421mil|Absolute=True">Component IC1-TP4056 (2.07mm,103.493mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1460.062mil|Location2.X=1651.81mil|Location1.Y=3930.394mil|Location2.Y=4029.109mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1460.062mil|Location2.X=1651.81mil|Location1.Y=3930.394mil|Location2.Y=4029.109mil|Absolute=True">SMT Small Component Cx9-10uF (13.13mm,90.585mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1460.062mil|Location2.X=1654.566mil|Location1.Y=4027.245mil|Location2.Y=4125.959mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1460.062mil|Location2.X=1654.566mil|Location1.Y=4027.245mil|Location2.Y=4125.959mil|Absolute=True">SMT Small Component Cx7-100nF (13.13mm,92.95mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1242.344mil|Location2.X=1314.344mil|Location1.Y=4066.704mil|Location2.Y=4211.704mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1242.344mil|Location2.X=1314.344mil|Location1.Y=4066.704mil|Location2.Y=4211.704mil|Absolute=True">SMT Small Component Cx6-1uF (6.66mm,94.67mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1130.14mil|Location2.X=1202.14mil|Location1.Y=4065.524mil|Location2.Y=4210.524mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1130.14mil|Location2.X=1202.14mil|Location1.Y=4065.524mil|Location2.Y=4210.524mil|Absolute=True">SMT Small Component Cx5-47uF (3.81mm,94.64mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1353.936mil|Location2.X=1425.936mil|Location1.Y=4267.882mil|Location2.Y=4412.882mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1353.936mil|Location2.X=1425.936mil|Location1.Y=4267.882mil|Location2.Y=4412.882mil|Absolute=True">SMT Small Component Cx4-10uF (9.52mm,99.78mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1099.038mil|Location2.X=1244.038mil|Location1.Y=4644.826mil|Location2.Y=4716.826mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1099.038mil|Location2.X=1244.038mil|Location1.Y=4644.826mil|Location2.Y=4716.826mil|Absolute=True">SMT Small Component Cx1-10uF (3.96mm,108.44mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1615.25mil|Location2.X=1773.25mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1615.25mil|Location2.X=1773.25mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True">SMT Small Component C31-100nF (16.107mm,17.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2740.246mil|Location2.X=2898.246mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2740.246mil|Location2.X=2898.246mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True">SMT Small Component C30-100nF (44.681mm,17.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3677.746mil|Location2.X=3835.746mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3677.746mil|Location2.X=3835.746mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True">SMT Small Component C29-100nF (68.494mm,17.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4427.746mil|Location2.X=4585.746mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4427.746mil|Location2.X=4585.746mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True">SMT Small Component C28-100nF (87.544mm,17.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5177.752mil|Location2.X=5335.752mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5177.752mil|Location2.X=5335.752mil|Location1.Y=1051.574mil|Location2.Y=1123.574mil|Absolute=True">SMT Small Component C27-100nF (106.594mm,17.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4427.746mil|Location2.X=4585.746mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4427.746mil|Location2.X=4585.746mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True">SMT Small Component C26-100nF (87.544mm,36.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3677.746mil|Location2.X=3835.746mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3677.746mil|Location2.X=3835.746mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True">SMT Small Component C25-100nF (68.494mm,36.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2927.746mil|Location2.X=3085.746mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2927.746mil|Location2.X=3085.746mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True">SMT Small Component C24-100nF (49.444mm,36.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1802.748mil|Location2.X=1960.748mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1802.748mil|Location2.X=1960.748mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True">SMT Small Component C23-100nF (20.869mm,36.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5177.746mil|Location2.X=5335.746mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5177.746mil|Location2.X=5335.746mil|Location1.Y=1801.574mil|Location2.Y=1873.574mil|Absolute=True">SMT Small Component C22-100nF (106.594mm,36.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1615.25mil|Location2.X=1773.25mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1615.25mil|Location2.X=1773.25mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True">SMT Small Component C21-100nF (16.107mm,55.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2552.746mil|Location2.X=2710.746mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2552.746mil|Location2.X=2710.746mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True">SMT Small Component C20-100nF (39.919mm,55.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3302.746mil|Location2.X=3460.746mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3302.746mil|Location2.X=3460.746mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True">SMT Small Component C19-100nF (58.969mm,55.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4052.746mil|Location2.X=4210.746mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4052.746mil|Location2.X=4210.746mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True">SMT Small Component C18-100nF (78.019mm,55.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4802.746mil|Location2.X=4960.746mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4802.746mil|Location2.X=4960.746mil|Location1.Y=2551.574mil|Location2.Y=2623.574mil|Absolute=True">SMT Small Component C17-100nF (97.069mm,55.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4615.246mil|Location2.X=4773.246mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4615.246mil|Location2.X=4773.246mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True">SMT Small Component C16-100nF (92.306mm,74.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3865.246mil|Location2.X=4023.246mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3865.246mil|Location2.X=4023.246mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True">SMT Small Component C15-100nF (73.256mm,74.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3115.246mil|Location2.X=3273.246mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3115.246mil|Location2.X=3273.246mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True">SMT Small Component C14-100nF (54.206mm,74.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2365.246mil|Location2.X=2523.246mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2365.246mil|Location2.X=2523.246mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True">SMT Small Component C13-100nF (35.156mm,74.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1521.498mil|Location2.X=1679.498mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1521.498mil|Location2.X=1679.498mil|Location1.Y=3301.574mil|Location2.Y=3373.574mil|Absolute=True">SMT Small Component C12-100nF (13.725mm,74.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5587.828mil|Location2.X=5671.784mil|Location1.Y=953.732mil|Location2.Y=1159.309mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5587.828mil|Location2.X=5671.784mil|Location1.Y=953.732mil|Location2.Y=1159.309mil|Absolute=True">SMT Small Component C11-100nF (117.18mm,16.896mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5609.287mil|Location2.X=5703.082mil|Location1.Y=1706.362mil|Location2.Y=1911.991mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5609.287mil|Location2.X=5703.082mil|Location1.Y=1706.362mil|Location2.Y=1911.991mil|Absolute=True">SMT Small Component C10-100nF (117.93mm,36.013mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5244.027mil|Location2.X=5316.7mil|Location1.Y=2456.358mil|Location2.Y=2661.991mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5244.027mil|Location2.X=5316.7mil|Location1.Y=2456.358mil|Location2.Y=2661.991mil|Absolute=True">SMT Small Component C9-100nF (108.32mm,55.063mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5057.413mil|Location2.X=5130.48mil|Location1.Y=3206.358mil|Location2.Y=3413.566mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5057.413mil|Location2.X=5130.48mil|Location1.Y=3206.358mil|Location2.Y=3413.566mil|Absolute=True">SMT Small Component C8-100nF (103.59mm,74.113mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1203.362mil|Location2.X=1275.428mil|Location1.Y=3234.52mil|Location2.Y=3440.236mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1203.362mil|Location2.X=1275.428mil|Location1.Y=3234.52mil|Location2.Y=3440.236mil|Absolute=True">SMT Small Component C7-100nF (5.67mm,76.04mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1622.543mil|Location2.X=1858.543mil|Location1.Y=4205.189mil|Location2.Y=4462.189mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1622.543mil|Location2.X=1858.543mil|Location1.Y=4205.189mil|Location2.Y=4462.189mil|Absolute=True">Small Component C6-Header2 (18.4mm,98.34mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=916.542mil|Location2.X=1074.542mil|Location1.Y=4644.826mil|Location2.Y=4716.826mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=916.542mil|Location2.X=1074.542mil|Location1.Y=4644.826mil|Location2.Y=4716.826mil|Absolute=True">SMT Small Component C5-100nF (0.62mm,108.44mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5415.442mil|Location2.X=5626.298mil|Location1.Y=3084.409mil|Location2.Y=3156.409mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5415.442mil|Location2.X=5626.298mil|Location1.Y=3084.409mil|Location2.Y=3156.409mil|Absolute=True">SMT Small Component C4-100nF (113.974mm,68.78mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4711.023mil|Location2.X=4783.023mil|Location1.Y=4576.057mil|Location2.Y=4797.898mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4711.023mil|Location2.X=4783.023mil|Location1.Y=4576.057mil|Location2.Y=4797.898mil|Absolute=True">SMT Small Component C1-100nF (94.79mm,108.264mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5363.073mil|Location2.X=5735.122mil|Location1.Y=2721.682mil|Location2.Y=3081.917mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5363.073mil|Location2.X=5735.122mil|Location1.Y=2721.682mil|Location2.Y=3081.917mil|Absolute=True">SOIC Component U2-PCF8575DBR (115.15mm,63.19mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4358.153mil|Location2.X=4917.209mil|Location1.Y=4224.043mil|Location2.Y=4899.239mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4358.153mil|Location2.X=4917.209mil|Location1.Y=4224.043mil|Location2.Y=4899.239mil|Absolute=True">Component ENC1-PEC11R-4120F-S0018 (92mm,106mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1444.176mil|Location2.X=1532.76mil|Location1.Y=3598.256mil|Location2.Y=3825.026mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1444.176mil|Location2.X=1532.76mil|Location1.Y=3598.256mil|Location2.Y=3825.026mil|Absolute=True">SMT Small Component D1-1N5824 (12.01mm,84.13mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1208.744mil|Location2.X=1609.924mil|Location1.Y=4751.602mil|Location2.Y=5064.594mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1208.744mil|Location2.X=1609.924mil|Location1.Y=4751.602mil|Location2.Y=5064.594mil|Absolute=True">SIP Component USB1-USB_Type_C (10mm,111.5mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1060.712mil|Location2.X=1196.538mil|Location1.Y=3279.556mil|Location2.Y=3466.366mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1060.712mil|Location2.X=1196.538mil|Location1.Y=3279.556mil|Location2.Y=3466.366mil|Absolute=True">Component U3-SN74LVT34DBVR (2.87mm,74.97mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1123.901mil|Location2.X=3583.831mil|Location1.Y=3615.186mil|Location2.Y=4670.801mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1123.901mil|Location2.X=3583.831mil|Location1.Y=3615.186mil|Location2.Y=4670.801mil|Absolute=True">DIP Component U1-ESP32_LILYGO (28.241mm,106mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4451.81mil|Location2.X=4523.81mil|Location1.Y=4039.638mil|Location2.Y=4244.016mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4451.81mil|Location2.X=4523.81mil|Location1.Y=4039.638mil|Location2.Y=4244.016mil|Absolute=True">SMT Small Component R6-330 (88.206mm,96.456mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4752.295mil|Location2.X=4824.52mil|Location1.Y=4038.457mil|Location2.Y=4244.016mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4752.295mil|Location2.X=4824.52mil|Location1.Y=4038.457mil|Location2.Y=4244.016mil|Absolute=True">SMT Small Component R4-330 (95.844mm,96.456mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4852.756mil|Location2.X=4924.756mil|Location1.Y=4037.67mil|Location2.Y=4245.772mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4852.756mil|Location2.X=4924.756mil|Location1.Y=4037.67mil|Location2.Y=4245.772mil|Absolute=True">SMT Small Component R2-10k (98.365mm,94.24mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4351.574mil|Location2.X=4423.574mil|Location1.Y=4040.032mil|Location2.Y=4244.748mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4351.574mil|Location2.X=4423.574mil|Location1.Y=4040.032mil|Location2.Y=4244.748mil|Absolute=True">SMT Small Component R1-10k (85.635mm,94.214mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4603.346mil|Location2.X=4675.346mil|Location1.Y=4560.114mil|Location2.Y=4797.898mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4603.346mil|Location2.X=4675.346mil|Location1.Y=4560.114mil|Location2.Y=4797.898mil|Absolute=True">SMT Small Component R3-10k (92.055mm,108.264mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1520.49mil|Location2.X=1868.01mil|Location1.Y=1135.318mil|Location2.Y=1275.08mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1520.49mil|Location2.X=1868.01mil|Location1.Y=1135.318mil|Location2.Y=1275.08mil|Absolute=True">Component L20-LED_SK6812 (17.287mm,20.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2645.486mil|Location2.X=2993.006mil|Location1.Y=1135.318mil|Location2.Y=1275.08mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2645.486mil|Location2.X=2993.006mil|Location1.Y=1135.318mil|Location2.Y=1275.08mil|Absolute=True">Component L19-LED_SK6812 (45.862mm,20.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3582.986mil|Location2.X=3930.506mil|Location1.Y=1135.304mil|Location2.Y=1275.066mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3582.986mil|Location2.X=3930.506mil|Location1.Y=1135.304mil|Location2.Y=1275.066mil|Absolute=True">Component L18-LED_SK6812 (69.674mm,20.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4332.986mil|Location2.X=4680.506mil|Location1.Y=1135.29mil|Location2.Y=1275.054mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4332.986mil|Location2.X=4680.506mil|Location1.Y=1135.29mil|Location2.Y=1275.054mil|Absolute=True">Component L17-LED_SK6812 (88.724mm,20.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5082.992mil|Location2.X=5430.512mil|Location1.Y=1135.304mil|Location2.Y=1275.066mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5082.992mil|Location2.X=5430.512mil|Location1.Y=1135.304mil|Location2.Y=1275.066mil|Absolute=True">Component L16-LED_SK6812 (107.774mm,20.146mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5082.986mil|Location2.X=5430.506mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5082.986mil|Location2.X=5430.506mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True">Component L15-LED_SK6812 (107.774mm,39.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4332.986mil|Location2.X=4680.506mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4332.986mil|Location2.X=4680.506mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True">Component L14-LED_SK6812 (88.724mm,39.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3582.986mil|Location2.X=3930.506mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3582.986mil|Location2.X=3930.506mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True">Component L13-LED_SK6812 (69.674mm,39.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2832.986mil|Location2.X=3180.506mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2832.986mil|Location2.X=3180.506mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True">Component L12-LED_SK6812 (50.624mm,39.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1707.988mil|Location2.X=2055.508mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1707.988mil|Location2.X=2055.508mil|Location1.Y=1885.288mil|Location2.Y=2025.05mil|Absolute=True">Component L11-LED_SK6812 (22.049mm,39.196mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1520.49mil|Location2.X=1868.01mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1520.49mil|Location2.X=1868.01mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True">Component L10-LED_SK6812 (17.287mm,58.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2457.986mil|Location2.X=2805.506mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2457.986mil|Location2.X=2805.506mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True">Component L9-LED_SK6812 (41.099mm,58.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3207.986mil|Location2.X=3555.506mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3207.986mil|Location2.X=3555.506mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True">Component L8-LED_SK6812 (60.149mm,58.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3957.986mil|Location2.X=4305.506mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3957.986mil|Location2.X=4305.506mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True">Component L7-LED_SK6812 (79.199mm,58.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4707.986mil|Location2.X=5055.506mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4707.986mil|Location2.X=5055.506mil|Location1.Y=2635.294mil|Location2.Y=2775.056mil|Absolute=True">Component L6-LED_SK6812 (98.249mm,58.246mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4520.486mil|Location2.X=4868.006mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4520.486mil|Location2.X=4868.006mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True">Component L5-LED_SK6812 (93.487mm,77.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3770.486mil|Location2.X=4118.006mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3770.486mil|Location2.X=4118.006mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True">Component L4-LED_SK6812 (74.437mm,77.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3020.486mil|Location2.X=3368.006mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3020.486mil|Location2.X=3368.006mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True">Component L3-LED_SK6812 (55.387mm,77.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2270.486mil|Location2.X=2618.006mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2270.486mil|Location2.X=2618.006mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True">Component L2-LED_SK6812 (36.337mm,77.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1426.738mil|Location2.X=1774.258mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1426.738mil|Location2.X=1774.258mil|Location1.Y=3385.294mil|Location2.Y=3525.056mil|Absolute=True">Component L1-LED_SK6812 (14.906mm,77.296mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4203.713mil|Location2.X=4881.549mil|Location1.Y=586.388mil|Location2.Y=1223.95mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4203.713mil|Location2.X=4881.549mil|Location1.Y=586.388mil|Location2.Y=1223.95mil|Absolute=True">Component K18-Switch_keyboard_kailh (88.724mm,12.526mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2516.213mil|Location2.X=3194.049mil|Location1.Y=586.415mil|Location2.Y=1223.976mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2516.213mil|Location2.X=3194.049mil|Location1.Y=586.415mil|Location2.Y=1223.976mil|Absolute=True">Component K17-Switch_keyboard_kailh (45.862mm,12.526mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1391.216mil|Location2.X=2069.052mil|Location1.Y=586.415mil|Location2.Y=1223.976mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1391.216mil|Location2.X=2069.052mil|Location1.Y=586.415mil|Location2.Y=1223.976mil|Absolute=True">Component K16-Switch_keyboard_kailh (17.287mm,12.526mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4953.713mil|Location2.X=5631.549mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4953.713mil|Location2.X=5631.549mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True">Component K15-Switch_keyboard_kailh (107.774mm,31.576mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4203.713mil|Location2.X=4881.549mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4203.713mil|Location2.X=4881.549mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True">Component K14-Switch_keyboard_kailh (88.724mm,31.576mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3453.713mil|Location2.X=4131.549mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3453.713mil|Location2.X=4131.549mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True">Component K13-Switch_keyboard_kailh (69.674mm,31.576mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2703.713mil|Location2.X=3381.549mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2703.713mil|Location2.X=3381.549mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True">Component K12-Switch_keyboard_kailh (50.624mm,31.576mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1578.715mil|Location2.X=2256.551mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1578.715mil|Location2.X=2256.551mil|Location1.Y=1336.385mil|Location2.Y=1973.947mil|Absolute=True">Component K11-Switch_keyboard_kailh (22.049mm,31.576mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4578.713mil|Location2.X=5256.549mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4578.713mil|Location2.X=5256.549mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True">Component K10-Switch_keyboard_kailh (98.249mm,50.626mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3828.713mil|Location2.X=4506.549mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3828.713mil|Location2.X=4506.549mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True">Component K9-Switch_keyboard_kailh (79.199mm,50.626mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3078.713mil|Location2.X=3756.549mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3078.713mil|Location2.X=3756.549mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True">Component K8-Switch_keyboard_kailh (60.149mm,50.626mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2328.713mil|Location2.X=3006.549mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2328.713mil|Location2.X=3006.549mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True">Component K7-Switch_keyboard_kailh (41.099mm,50.626mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1391.216mil|Location2.X=2069.052mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1391.216mil|Location2.X=2069.052mil|Location1.Y=2086.391mil|Location2.Y=2723.953mil|Absolute=True">Component K6-Switch_keyboard_kailh (17.287mm,50.626mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4391.213mil|Location2.X=5069.049mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4391.213mil|Location2.X=5069.049mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True">Component K5-Switch_keyboard_kailh (93.487mm,69.676mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3641.213mil|Location2.X=4319.049mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3641.213mil|Location2.X=4319.049mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True">Component K4-Switch_keyboard_kailh (74.437mm,69.676mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2891.213mil|Location2.X=3569.049mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2891.213mil|Location2.X=3569.049mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True">Component K3-Switch_keyboard_kailh (55.387mm,69.676mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2141.213mil|Location2.X=2819.049mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2141.213mil|Location2.X=2819.049mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True">Component K2-Switch_keyboard_kailh (36.337mm,69.676mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1297.465mil|Location2.X=1975.301mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1297.465mil|Location2.X=1975.301mil|Location1.Y=2836.391mil|Location2.Y=3473.953mil|Absolute=True">Component K1-Switch_keyboard_kailh (14.906mm,69.676mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1951.926mil|Location2.X=2040.508mil|Location1.Y=918.614mil|Location2.Y=1145.386mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1951.926mil|Location2.X=2040.508mil|Location1.Y=918.614mil|Location2.Y=1145.386mil|Absolute=True">SMT Small Component D19-1N5819HW-7-F (24.907mm,15.427mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4764.424mil|Location2.X=4853.006mil|Location1.Y=918.614mil|Location2.Y=1145.386mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4764.424mil|Location2.X=4853.006mil|Location1.Y=918.614mil|Location2.Y=1145.386mil|Absolute=True">SMT Small Component D18-1N5819HW-7-F (96.344mm,15.427mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3076.924mil|Location2.X=3165.506mil|Location1.Y=918.614mil|Location2.Y=1145.386mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3076.924mil|Location2.X=3165.506mil|Location1.Y=918.614mil|Location2.Y=1145.386mil|Absolute=True">SMT Small Component D17-1N5819HW-7-F (53.482mm,15.427mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5521.456mil|Location2.X=5610.04mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5521.456mil|Location2.X=5610.04mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True">SMT Small Component D16-1N5819HW-7-F (115.573mm,34.476mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4764.424mil|Location2.X=4853.006mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4764.424mil|Location2.X=4853.006mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True">SMT Small Component D15-1N5819HW-7-F (96.344mm,34.476mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4014.424mil|Location2.X=4103.006mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4014.424mil|Location2.X=4103.006mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True">SMT Small Component D14-1N5819HW-7-F (77.294mm,34.476mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3264.424mil|Location2.X=3353.006mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3264.424mil|Location2.X=3353.006mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True">SMT Small Component D13-1N5819HW-7-F (58.244mm,34.476mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2139.426mil|Location2.X=2228.008mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2139.426mil|Location2.X=2228.008mil|Location1.Y=1668.564mil|Location2.Y=1895.335mil|Absolute=True">SMT Small Component D12-1N5819HW-7-F (29.669mm,34.476mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5146.536mil|Location2.X=5235.118mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5146.536mil|Location2.X=5235.118mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True">SMT Small Component D11-1N5819HW-7-F (106.05mm,53.526mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4389.424mil|Location2.X=4478.006mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4389.424mil|Location2.X=4478.006mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True">SMT Small Component D10-1N5819HW-7-F (86.819mm,53.526mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3639.424mil|Location2.X=3728.006mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3639.424mil|Location2.X=3728.006mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True">SMT Small Component D9-1N5819HW-7-F (67.769mm,53.526mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2889.424mil|Location2.X=2978.006mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2889.424mil|Location2.X=2978.006mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True">SMT Small Component D8-1N5819HW-7-F (48.719mm,53.526mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1958.972mil|Location2.X=2047.554mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1958.972mil|Location2.X=2047.554mil|Location1.Y=2418.56mil|Location2.Y=2645.331mil|Absolute=True">SMT Small Component D7-1N5819HW-7-F (25.086mm,53.526mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4943.236mil|Location2.X=5031.818mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4943.236mil|Location2.X=5031.818mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True">SMT Small Component D6-1N5819HW-7-F (100.886mm,72.576mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4193.236mil|Location2.X=4281.818mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4193.236mil|Location2.X=4281.818mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True">SMT Small Component D5-1N5819HW-7-F (81.836mm,72.576mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3451.924mil|Location2.X=3540.506mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3451.924mil|Location2.X=3540.506mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True">SMT Small Component D4-1N5819HW-7-F (63.007mm,72.576mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2701.924mil|Location2.X=2790.506mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2701.924mil|Location2.X=2790.506mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True">SMT Small Component D3-1N5819HW-7-F (43.957mm,72.576mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1858.176mil|Location2.X=1946.758mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1858.176mil|Location2.X=1946.758mil|Location1.Y=3168.56mil|Location2.Y=3395.331mil|Absolute=True">SMT Small Component D2-1N5819HW-7-F (22.526mm,72.576mm) on Bottom Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4652.282mil|Location2.X=4724.282mil|Location1.Y=4037.67mil|Location2.Y=4244.016mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4652.282mil|Location2.X=4724.282mil|Location1.Y=4037.67mil|Location2.Y=4244.016mil|Absolute=True">SMT Small Component C3-100nF (93.298mm,96.456mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4552.046mil|Location2.X=4624.046mil|Location1.Y=4038.851mil|Location2.Y=4244.016mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4552.046mil|Location2.X=4624.046mil|Location1.Y=4038.851mil|Location2.Y=4244.016mil|Absolute=True">SMT Small Component C2-100nF (90.752mm,96.456mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

@@ -1,0 +1,237 @@
+Added Component: Designator=*1(Switch_keyboard_kailh)
+Added Component: Designator=*2(Switch_keyboard_kailh)
+Added Component: Designator=*3(Switch_keyboard_kailh)
+Added Component: Designator=*4(Switch_keyboard_kailh)
+Added Component: Designator=*5(Switch_keyboard_kailh)
+Added Component: Designator=*6(Switch_keyboard_kailh)
+Added Component: Designator=*7(Switch_keyboard_kailh)
+Added Component: Designator=*8(Switch_keyboard_kailh)
+Added Component: Designator=*9(Switch_keyboard_kailh)
+Added Component: Designator=*10(Switch_keyboard_kailh)
+Added Component: Designator=*11(Switch_keyboard_kailh)
+Added Component: Designator=*12(Switch_keyboard_kailh)
+Added Component: Designator=*13(Switch_keyboard_kailh)
+Added Component: Designator=*14(Switch_keyboard_kailh)
+Added Component: Designator=*15(Switch_keyboard_kailh)
+Added Component: Designator=*16(Switch_keyboard_kailh)
+Added Component: Designator=*17(Switch_keyboard_kailh)
+Added Component: Designator=D1(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D2(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D3(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D4(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D5(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D6(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D7(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D8(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D9(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D10(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D11(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D12(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D13(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D14(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D15(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D16(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=D17(D1A)
+Add component (AddParameter): Name = "Value"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=R1(SM-RES-0805)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=R2(SM-RES-0805)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=R3(SM-RES-0805)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=R4(SM-RES-0805)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=U1(ESP32_LILYGO_S3_T-DISPLAY)
+Added Component: Designator=U2(DB0024A_N)
+Add component (AddParameter): Name = "5V Tolerant I/O"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "# of I/Os"; Value = "16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Channel Width"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "MO-150"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.ti.com/general/docs/lit/getliterature.tsp?genericPartNumber=PCF8575&fileType=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.ti.com/litv/pdf/mpds211a"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Configuration Registers"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "SCPS121D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Eco-Plan"; Value = "Green (RoHS & no Sb/Br)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Enable Pin"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "EXP Pin"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "fSCLK(Max)(MHz)"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Function"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "I2C Address"; Value = "0100 xxx"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Interrupt Output"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Low Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Master Side I2C Bus Capacitance Supported(pF)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Frequency(kHz)"; Value = "400"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "No. of Outputs"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "On-Chip Power-on-Reset"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Open Drain I/O Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "24-Pin Plastic Small Outline Package, 8.2 x 5.3 mm Body, 0.65 mm Pitch"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DB0024A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "revE, Dec-2001"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "PCF8575DBR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Push-Pull I/O Type"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reset Input"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Simultaneously Active Channels"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Slave Side I2C Bus Capacitance Supported(pF)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SubFamily"; Value = "I2C IO Expander"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Technology Family"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "tpd max(ns)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vcc range(V)"; Value = "2.5 to 5.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VCC(Max)(V)"; Value = "5.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VCC(Min)(V)"; Value = "2.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Nodes(V)"; Value = "5.5, 3.6, 2.7, 2.5"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Net*1_1 Pin=*1-1
+Added Pin To Net: NetName=Net*1_1 Pin=*2-1
+Added Pin To Net: NetName=Net*1_1 Pin=*3-1
+Added Pin To Net: NetName=Net*1_1 Pin=*4-1
+Added Pin To Net: NetName=Net*1_1 Pin=*5-1
+Added Pin To Net: NetName=Net*1_1 Pin=*6-1
+Added Pin To Net: NetName=Net*1_1 Pin=*7-1
+Added Pin To Net: NetName=Net*1_1 Pin=*8-1
+Added Pin To Net: NetName=Net*1_1 Pin=*9-1
+Added Pin To Net: NetName=Net*1_1 Pin=*10-1
+Added Pin To Net: NetName=Net*1_1 Pin=*11-1
+Added Pin To Net: NetName=Net*1_1 Pin=*12-1
+Added Pin To Net: NetName=Net*1_1 Pin=*13-1
+Added Pin To Net: NetName=Net*1_1 Pin=*14-1
+Added Pin To Net: NetName=Net*1_1 Pin=*15-1
+Added Pin To Net: NetName=Net*1_1 Pin=*16-1
+Added Pin To Net: NetName=Net*1_1 Pin=*17-1
+Added Pin To Net: NetName=Net*1_1 Pin=D1-1
+Added Pin To Net: NetName=Net*1_1 Pin=D2-1
+Added Pin To Net: NetName=Net*1_1 Pin=D3-1
+Added Pin To Net: NetName=Net*1_1 Pin=D4-1
+Added Pin To Net: NetName=Net*1_1 Pin=D5-1
+Added Pin To Net: NetName=Net*1_1 Pin=D9-1
+Added Pin To Net: NetName=Net*1_1 Pin=R1-1
+Added Pin To Net: NetName=Net*1_1 Pin=R2-1
+Added Pin To Net: NetName=Net*1_1 Pin=R3-1
+Added Pin To Net: NetName=Net*1_1 Pin=R4-1
+Added Net: Name=Net*1_1
+Added Pin To Net: NetName=Net*1_2 Pin=*1-2
+Added Pin To Net: NetName=Net*1_2 Pin=D1-2
+Added Pin To Net: NetName=Net*1_2 Pin=D15-1
+Added Net: Name=Net*1_2
+Added Pin To Net: NetName=Net*2_2 Pin=*2-2
+Added Pin To Net: NetName=Net*2_2 Pin=D2-2
+Added Pin To Net: NetName=Net*2_2 Pin=D10-1
+Added Net: Name=Net*2_2
+Added Pin To Net: NetName=Net*3_2 Pin=*3-2
+Added Pin To Net: NetName=Net*3_2 Pin=D3-2
+Added Pin To Net: NetName=Net*3_2 Pin=D6-1
+Added Net: Name=Net*3_2
+Added Pin To Net: NetName=Net*4_2 Pin=*4-2
+Added Pin To Net: NetName=Net*4_2 Pin=D4-2
+Added Pin To Net: NetName=Net*4_2 Pin=D7-1
+Added Net: Name=Net*4_2
+Added Pin To Net: NetName=Net*5_2 Pin=*5-2
+Added Pin To Net: NetName=Net*5_2 Pin=D5-2
+Added Pin To Net: NetName=Net*5_2 Pin=D8-1
+Added Net: Name=Net*5_2
+Added Pin To Net: NetName=Net*6_2 Pin=*6-2
+Added Pin To Net: NetName=Net*6_2 Pin=D6-2
+Added Pin To Net: NetName=Net*6_2 Pin=D11-1
+Added Net: Name=Net*6_2
+Added Pin To Net: NetName=Net*7_2 Pin=*7-2
+Added Pin To Net: NetName=Net*7_2 Pin=D7-2
+Added Pin To Net: NetName=Net*7_2 Pin=D12-1
+Added Net: Name=Net*7_2
+Added Pin To Net: NetName=Net*8_2 Pin=*8-2
+Added Pin To Net: NetName=Net*8_2 Pin=D8-2
+Added Pin To Net: NetName=Net*8_2 Pin=D13-1
+Added Net: Name=Net*8_2
+Added Pin To Net: NetName=Net*9_2 Pin=*9-2
+Added Pin To Net: NetName=Net*9_2 Pin=D9-2
+Added Pin To Net: NetName=Net*9_2 Pin=D14-1
+Added Net: Name=Net*9_2
+Added Pin To Net: NetName=Net*10_2 Pin=*10-2
+Added Pin To Net: NetName=Net*10_2 Pin=D10-2
+Added Net: Name=Net*10_2
+Added Pin To Net: NetName=Net*11_2 Pin=*11-2
+Added Pin To Net: NetName=Net*11_2 Pin=D11-2
+Added Pin To Net: NetName=Net*11_2 Pin=D16-1
+Added Net: Name=Net*11_2
+Added Pin To Net: NetName=Net*12_2 Pin=*12-2
+Added Pin To Net: NetName=Net*12_2 Pin=D12-2
+Added Net: Name=Net*12_2
+Added Pin To Net: NetName=Net*13_2 Pin=*13-2
+Added Pin To Net: NetName=Net*13_2 Pin=D13-2
+Added Pin To Net: NetName=Net*13_2 Pin=D17-1
+Added Net: Name=Net*13_2
+Added Pin To Net: NetName=Net*14_2 Pin=*14-2
+Added Pin To Net: NetName=Net*14_2 Pin=D14-2
+Added Net: Name=Net*14_2
+Added Pin To Net: NetName=Net*15_2 Pin=*15-2
+Added Pin To Net: NetName=Net*15_2 Pin=D15-2
+Added Net: Name=Net*15_2
+Added Pin To Net: NetName=Net*16_2 Pin=*16-2
+Added Pin To Net: NetName=Net*16_2 Pin=D16-2
+Added Net: Name=Net*16_2
+Added Pin To Net: NetName=Net*17_2 Pin=*17-2
+Added Pin To Net: NetName=Net*17_2 Pin=D17-2
+Added Net: Name=Net*17_2
+Added Pin To Net: NetName=VCC Pin=R1-2
+Added Pin To Net: NetName=VCC Pin=R2-2
+Added Pin To Net: NetName=VCC Pin=R3-2
+Added Pin To Net: NetName=VCC Pin=R4-2
+Added Net: Name=VCC
+Added Member To Class: ClassName=Sheet1 Member=Component *1 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *2 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *3 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *4 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *5 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *6 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *7 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *8 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *9 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *10 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *11 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *12 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *13 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *14 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *15 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *16 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component *17 Switch_keyboard_kailh
+Added Member To Class: ClassName=Sheet1 Member=Component D1 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D2 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D3 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D4 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D5 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D6 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D7 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D8 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D9 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D10 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D11 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D12 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D13 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D14 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D15 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D16 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component D17 1N4007
+Added Member To Class: ClassName=Sheet1 Member=Component R1 10k
+Added Member To Class: ClassName=Sheet1 Member=Component R2 10k
+Added Member To Class: ClassName=Sheet1 Member=Component R3 10k
+Added Member To Class: ClassName=Sheet1 Member=Component R4 10k
+Added Member To Class: ClassName=Sheet1 Member=Component U1 ESP32_LILYGO
+Added Member To Class: ClassName=Sheet1 Member=Component U2 PCF8575DBR

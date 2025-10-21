@@ -1,0 +1,17 @@
+Removed Pin From Net: NetName=VBAT Pin=Cx4-2
+Change Component Footprint: Designator=Cx1 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Change Component Footprint: Designator=Cx2 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Change Component Footprint: Designator=Cx3 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Change Component Footprint: Designator=Cx4 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Change Component Footprint: Designator=Cx5 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Change Component Footprint: Designator=Cx6 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Change Component Footprint: Designator=Cx7 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Change Component Footprint: Designator=Cx8 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Change Component Footprint: Designator=Cx9 Old Footprint=SM-CAP-0805 New Footprint=CN-SMD-0805
+Added Component: Designator=J1(JP2)
+Add component (AddParameter): Name = "Value"; Value = "JP 2"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VBAT Pin=J1-2
+Added Pin To Net: NetName=NetCx4_2 Pin=Cx4-2
+Added Pin To Net: NetName=NetCx4_2 Pin=J1-1
+Added Net: Name=NetCx4_2
+Added Member To Class: ClassName=MCU Member=Component J1 Jumper 2

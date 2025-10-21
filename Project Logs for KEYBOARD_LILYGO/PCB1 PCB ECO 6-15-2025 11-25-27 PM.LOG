@@ -1,0 +1,24 @@
+Change Net Name : Old Net Name=NetL1_2 New Net Name=LED_DIN2
+Change Net Name : Old Net Name=NetL1_4 New Net Name=LED_DIN1
+Change Net Name : Old Net Name=NetL2_2 New Net Name=LED_DIN3
+Change Net Name : Old Net Name=NetL3_2 New Net Name=LED_DIN4
+Change Net Name : Old Net Name=NetL4_2 New Net Name=LED_DIN5
+Change Net Name : Old Net Name=NetL5_2 New Net Name=LED_DIN6
+Change Net Name : Old Net Name=NetL6_2 New Net Name=LED_DIN11
+Change Net Name : Old Net Name=NetL6_4 New Net Name=LED_DIN10
+Change Net Name : Old Net Name=NetL7_4 New Net Name=LED_DIN9
+Change Net Name : Old Net Name=NetL8_4 New Net Name=LED_DIN8
+Change Net Name : Old Net Name=NetL9_4 New Net Name=LED_DIN7
+Change Net Name : Old Net Name=NetL11_2 New Net Name=LED_DIN12
+Change Net Name : Old Net Name=NetL12_2 New Net Name=LED_DIN13
+Change Net Name : Old Net Name=NetL13_2 New Net Name=LED_DIN14
+Change Net Name : Old Net Name=NetL14_2 New Net Name=LED_DIN15
+Change Net Name : Old Net Name=NetL15_2 New Net Name=LED_DIN16
+Change Net Name : Old Net Name=NetL16_4 New Net Name=LED_DIN20
+Change Net Name : Old Net Name=NetL17_4 New Net Name=LED_DIN19
+Change Net Name : Old Net Name=NetL18_4 New Net Name=LED_DIN18
+Change Net Name : Old Net Name=NetL19_4 New Net Name=LED_DIN17
+Added Member To Class: ClassName=MCU Member=Component C1 100nF
+Added Member To Class: ClassName=MCU Member=Component R2 10k
+Added Member To Class: ClassName=MCU Member=Component R3 10k
+Added Member To Class: ClassName=MCU Member=Component R5 10k

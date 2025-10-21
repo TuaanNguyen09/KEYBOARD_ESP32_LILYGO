@@ -1,0 +1,556 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\Public\Documents\Altium\Projects\KEYBOARD_LILYGO\PCB1.PcbDoc
+Date     : 6/28/2025
+Time     : 1:04:31 PM
+
+ERROR : More than 500 violations detected, DRC was stopped
+
+Processing Rule : Clearance Constraint (Gap=0.35mm) (All),(All)
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (107.774mm,31.576mm) on Bottom Layer And Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (107.774mm,31.576mm) on Bottom Layer And Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (107.774mm,31.576mm) on Bottom Layer And Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (107.774mm,31.576mm) on Bottom Layer And Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (107.774mm,31.576mm) on Bottom Layer And Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (107.774mm,31.576mm) on Bottom Layer And Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.342mm < 0.35mm) Between Arc (119.435mm,62.505mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Arc (119.435mm,62.505mm) on Bottom Layer And Track (118.435mm,64.905mm)(120.277mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.293mm < 0.35mm) Between Arc (119.435mm,62.505mm) on Bottom Layer And Via (120.76mm,64.705mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Arc (119.435mm,67.955mm) on Bottom Layer And Pad U2-3(118.435mm,66.855mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Arc (119.435mm,67.955mm) on Bottom Layer And Pad U2-5(118.435mm,65.555mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.296mm < 0.35mm) Between Arc (119.435mm,67.955mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.293mm < 0.35mm) Between Arc (119.435mm,67.955mm) on Bottom Layer And Via (120.76mm,65.755mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Arc (120.277mm,64.222mm) on Bottom Layer And Arc (120.277mm,66.238mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.337mm < 0.35mm) Between Arc (120.277mm,66.238mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Arc (120.277mm,66.238mm) on Bottom Layer And Track (118.435mm,64.905mm)(120.277mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.261mm < 0.35mm) Between Arc (120.282mm,71.865mm) on Bottom Layer And Hole of Pad Free-2(120.301mm,72mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (17.287mm,12.526mm) on Bottom Layer And Hole of Pad K16-(17.287mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (17.287mm,12.526mm) on Bottom Layer And Hole of Pad K16-(17.287mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (17.287mm,50.626mm) on Bottom Layer And Hole of Pad K6-(17.287mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (22.049mm,31.576mm) on Bottom Layer And Hole of Pad K11-(22.049mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (22.049mm,31.576mm) on Bottom Layer And Hole of Pad K11-(22.049mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (33.797mm,64.596mm) on Top Layer And Hole of Pad K2-(33.797mm,64.596mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Arc (34.12mm,71.251mm) on Top Layer And Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (36.337mm,69.676mm) on Bottom Layer And Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (36.337mm,69.676mm) on Top Layer And Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (36.337mm,69.676mm) on Top Layer And Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (38.5mm,65.64mm) on Top Layer And Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (40.147mm,67.136mm) on Top Layer And Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (41.099mm,50.626mm) on Bottom Layer And Hole of Pad K7-(41.099mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (41.794mm,65.64mm) on Top Layer And Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (45.862mm,12.526mm) on Bottom Layer And Hole of Pad K17-(45.862mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (45.862mm,12.526mm) on Bottom Layer And Hole of Pad K17-(45.862mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (50.624mm,31.576mm) on Bottom Layer And Hole of Pad K12-(50.624mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (52.847mm,64.596mm) on Top Layer And Hole of Pad K3-(52.847mm,64.596mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (52.847mm,64.596mm) on Top Layer And Hole of Pad K3-(52.847mm,64.596mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Arc (53.17mm,71.251mm) on Top Layer And Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (55.387mm,69.676mm) on Bottom Layer And Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (55.387mm,69.676mm) on Top Layer And Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (57.604mm,71.25mm) on Top Layer And Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (59.197mm,67.136mm) on Top Layer And Hole of Pad K3-(59.197mm,67.136mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (59.197mm,67.136mm) on Top Layer And Hole of Pad K3-(59.197mm,67.136mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (60.149mm,50.626mm) on Bottom Layer And Hole of Pad K8-(60.149mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (60.149mm,50.626mm) on Bottom Layer And Hole of Pad K8-(60.149mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (69.674mm,31.576mm) on Bottom Layer And Hole of Pad K13-(69.674mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (69.674mm,31.576mm) on Bottom Layer And Hole of Pad K13-(69.674mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (71.897mm,64.596mm) on Top Layer And Hole of Pad K4-(71.897mm,64.596mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (71.897mm,64.596mm) on Top Layer And Hole of Pad K4-(71.897mm,64.596mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (74.437mm,69.676mm) on Bottom Layer And Hole of Pad K4-(74.437mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (74.437mm,69.676mm) on Top Layer And Hole of Pad K4-(74.437mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.29mm < 0.35mm) Between Arc (74.437mm,69.676mm) on Top Layer And Track (70.635mm,72.685mm)(78.275mm,72.685mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (78.247mm,67.136mm) on Top Layer And Hole of Pad K4-(78.247mm,67.136mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (79.199mm,50.626mm) on Bottom Layer And Hole of Pad K9-(79.199mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (79.199mm,50.626mm) on Bottom Layer And Hole of Pad K9-(79.199mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (79.199mm,50.626mm) on Bottom Layer And Hole of Pad K9-(79.199mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,12.526mm) on Bottom Layer And Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,12.526mm) on Bottom Layer And Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,12.526mm) on Bottom Layer And Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,12.526mm) on Bottom Layer And Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,12.526mm) on Bottom Layer And Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,12.526mm) on Bottom Layer And Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,31.576mm) on Bottom Layer And Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,31.576mm) on Bottom Layer And Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,31.576mm) on Bottom Layer And Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,31.576mm) on Bottom Layer And Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,31.576mm) on Bottom Layer And Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (88.724mm,31.576mm) on Bottom Layer And Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (90.947mm,64.596mm) on Top Layer And Hole of Pad K5-(90.947mm,64.596mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (90.947mm,64.596mm) on Top Layer And Hole of Pad K5-(90.947mm,64.596mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (93.487mm,69.676mm) on Bottom Layer And Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (93.487mm,69.676mm) on Bottom Layer And Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (93.487mm,69.676mm) on Bottom Layer And Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (93.487mm,69.676mm) on Bottom Layer And Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (93.487mm,69.676mm) on Bottom Layer And Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (93.487mm,69.676mm) on Bottom Layer And Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (93.487mm,69.676mm) on Top Layer And Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (97.297mm,67.136mm) on Top Layer And Hole of Pad K5-(97.297mm,67.136mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (98.249mm,50.626mm) on Bottom Layer And Hole of Pad K10-(98.249mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (98.249mm,50.626mm) on Bottom Layer And Hole of Pad K10-(98.249mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (98.249mm,50.626mm) on Bottom Layer And Hole of Pad K10-(98.249mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (98.249mm,50.626mm) on Bottom Layer And Hole of Pad K10-(98.249mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (98.249mm,50.626mm) on Bottom Layer And Hole of Pad K10-(98.249mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Arc (98.249mm,50.626mm) on Bottom Layer And Hole of Pad K10-(98.249mm,50.626mm) on Multi-Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L10-1(19.887mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L10-2(19.887mm,58.996mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L10-3(14.687mm,58.996mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L10-4(14.687mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L1-1(17.506mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L11-1(24.649mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L11-2(24.649mm,39.946mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L11-3(19.449mm,39.946mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L11-4(19.449mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L1-2(17.506mm,78.046mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L1-3(12.306mm,78.046mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L13-1(72.274mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L13-2(72.274mm,39.946mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L13-3(67.074mm,39.946mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L13-4(67.074mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L1-4(12.306mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L15-1(110.374mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L15-2(110.374mm,39.946mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L15-3(105.174mm,39.946mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L15-4(105.174mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L16-1(110.374mm,19.396mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L16-3(105.174mm,20.896mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L16-4(105.174mm,19.396mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L17-1(91.324mm,19.396mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L17-2(91.324mm,20.896mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L17-3(86.124mm,20.896mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L17-4(86.124mm,19.396mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L19-1(48.462mm,19.396mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L19-2(48.462mm,20.896mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L19-3(43.262mm,20.896mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L19-4(43.262mm,19.396mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L2-1(38.937mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L2-2(38.937mm,78.046mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L2-3(33.737mm,78.046mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L2-4(33.737mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L4-1(77.037mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L4-2(77.037mm,78.046mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L4-3(71.837mm,78.046mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L4-4(71.837mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L5-1(96.087mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L5-2(96.087mm,78.046mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L5-3(90.887mm,78.046mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L5-4(90.887mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L6-1(100.849mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L6-2(100.849mm,58.996mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L6-3(95.649mm,58.996mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L6-4(95.649mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L8-1(62.749mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L8-2(62.749mm,58.996mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L8-3(57.549mm,58.996mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L8-4(57.549mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L9-1(43.699mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (Collision < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L9-2(43.699mm,58.996mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L9-3(38.499mm,58.996mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0mm < 0.35mm) Between Board Cutout (Multi-Layer)Region (0 hole(s)) Multi-Layer And Pad L9-4(38.499mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.226mm < 0.35mm) Between Pad C5-1(0.62mm,108.44mm) on Bottom Layer And Track (0.77mm,107.34mm)(1.017mm,107.092mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.226mm < 0.35mm) Between Pad C5-1(0.62mm,108.44mm) on Bottom Layer And Track (-0.83mm,107.34mm)(0.77mm,107.34mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.274mm < 0.35mm) Between Pad C5-2(-1.666mm,108.44mm) on Bottom Layer And Track (-0.83mm,107.34mm)(0.77mm,107.34mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.274mm < 0.35mm) Between Pad C5-2(-1.666mm,108.44mm) on Bottom Layer And Track (-1.92mm,106.25mm)(-0.83mm,107.34mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.33mm < 0.35mm) Between Pad C7-1(5.67mm,76.04mm) on Bottom Layer And Track (4.025mm,74.9mm)(7.44mm,74.9mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.336mm < 0.35mm) Between Pad C7-2(5.67mm,73.754mm) on Bottom Layer And Track (4.025mm,74.9mm)(7.44mm,74.9mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.288mm < 0.35mm) Between Pad Cx1-1(4.96mm,108.44mm) on Bottom Layer And Track (3.408mm,107.992mm)(3.975mm,107.425mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.288mm < 0.35mm) Between Pad Cx1-1(4.96mm,108.44mm) on Bottom Layer And Track (3.975mm,105.968mm)(3.975mm,107.425mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.331mm < 0.35mm) Between Pad Cx5-1(3.81mm,95.64mm) on Bottom Layer And Track (1.057mm,94.957mm)(3.975mm,97.875mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.288mm < 0.35mm) Between Pad D10-A(86.819mm,51.846mm) on Bottom Layer And Track (80.693mm,52.56mm)(85.927mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D10-A(86.819mm,51.846mm) on Bottom Layer And Track (85.927mm,52.56mm)(86.268mm,52.901mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D10-A(86.819mm,51.846mm) on Bottom Layer And Track (86.268mm,52.901mm)(87.371mm,52.901mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D12-A(29.669mm,32.796mm) on Bottom Layer And Track (28.617mm,33.35mm)(29.118mm,33.851mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D12-A(29.669mm,32.796mm) on Bottom Layer And Track (29.118mm,33.851mm)(30.221mm,33.851mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D12-A(29.669mm,32.796mm) on Bottom Layer And Track (30.221mm,33.851mm)(30.721mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D14-A(77.294mm,32.796mm) on Bottom Layer And Track (76.242mm,33.35mm)(76.743mm,33.851mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D14-A(77.294mm,32.796mm) on Bottom Layer And Track (76.743mm,33.851mm)(77.846mm,33.851mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D14-A(77.294mm,32.796mm) on Bottom Layer And Track (77.846mm,33.851mm)(78.346mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D15-A(96.344mm,32.796mm) on Bottom Layer And Track (95.292mm,33.35mm)(95.793mm,33.851mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D15-A(96.344mm,32.796mm) on Bottom Layer And Track (95.793mm,33.851mm)(96.896mm,33.851mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D15-A(96.344mm,32.796mm) on Bottom Layer And Track (96.896mm,33.851mm)(97.396mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D17-A(24.907mm,13.747mm) on Bottom Layer And Track (23.813mm,14.26mm)(24.355mm,14.802mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D17-A(24.907mm,13.747mm) on Bottom Layer And Track (24.355mm,14.802mm)(25.458mm,14.802mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D17-A(24.907mm,13.747mm) on Bottom Layer And Track (25.458mm,14.802mm)(26mm,14.26mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D18-A(53.482mm,13.747mm) on Bottom Layer And Track (52.93mm,14.802mm)(54.033mm,14.802mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D19-A(96.344mm,13.747mm) on Bottom Layer And Track (95.793mm,14.802mm)(96.896mm,14.802mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D19-A(96.344mm,13.747mm) on Bottom Layer And Track (96.896mm,14.802mm)(97.438mm,14.26mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D2-A(22.526mm,70.896mm) on Bottom Layer And Track (21.533mm,71.51mm)(21.974mm,71.951mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D2-A(22.526mm,70.896mm) on Bottom Layer And Track (21.974mm,71.951mm)(23.077mm,71.951mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D2-A(22.526mm,70.896mm) on Bottom Layer And Track (23.077mm,71.951mm)(23.518mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D3-A(43.957mm,70.896mm) on Bottom Layer And Track (42.965mm,71.51mm)(43.405mm,71.951mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D3-A(43.957mm,70.896mm) on Bottom Layer And Track (44.508mm,71.951mm)(44.949mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D4-A(63.007mm,70.896mm) on Bottom Layer And Track (62.455mm,71.951mm)(63.558mm,71.951mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D4-A(63.007mm,70.896mm) on Bottom Layer And Track (63.558mm,71.951mm)(63.999mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D5-A(81.836mm,70.896mm) on Bottom Layer And Track (80.844mm,71.51mm)(81.285mm,71.951mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D5-A(81.836mm,70.896mm) on Bottom Layer And Track (82.387mm,71.951mm)(82.828mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.288mm < 0.35mm) Between Pad D7-A(25.086mm,51.846mm) on Bottom Layer And Track (18.781mm,52.56mm)(24.194mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D7-A(25.086mm,51.846mm) on Bottom Layer And Track (24.534mm,52.901mm)(25.637mm,52.901mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D7-A(25.086mm,51.846mm) on Bottom Layer And Track (25.637mm,52.901mm)(25.978mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.288mm < 0.35mm) Between Pad D8-A(48.719mm,51.846mm) on Bottom Layer And Track (42.593mm,52.56mm)(47.827mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D8-A(48.719mm,51.846mm) on Bottom Layer And Track (47.827mm,52.56mm)(48.168mm,52.901mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D8-A(48.719mm,51.846mm) on Bottom Layer And Track (48.168mm,52.901mm)(49.271mm,52.901mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D8-A(48.719mm,51.846mm) on Bottom Layer And Track (49.271mm,52.901mm)(49.611mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.288mm < 0.35mm) Between Pad D9-A(67.769mm,51.846mm) on Bottom Layer And Track (61.643mm,52.56mm)(66.877mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D9-A(67.769mm,51.846mm) on Bottom Layer And Track (66.877mm,52.56mm)(67.218mm,52.901mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D9-A(67.769mm,51.846mm) on Bottom Layer And Track (67.218mm,52.901mm)(68.321mm,52.901mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad D9-A(67.769mm,51.846mm) on Bottom Layer And Track (68.321mm,52.901mm)(68.661mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.288mm < 0.35mm) Between Pad D9-A(67.769mm,51.846mm) on Bottom Layer And Track (68.661mm,52.56mm)(77.705mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.214mm < 0.35mm) Between Hole of Pad Free-2(0mm,72mm) on Multi-Layer And Track (1.94mm,73.36mm)(1.971mm,72.613mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.214mm < 0.35mm) Between Hole of Pad Free-2(0mm,72mm) on Multi-Layer And Track (1.971mm,72.613mm)(2.264mm,72.32mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.346mm < 0.35mm) Between Pad IC1-1(0.165mm,105.968mm) on Bottom Layer And Track (0.77mm,107.34mm)(1.017mm,107.092mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.212mm < 0.35mm) Between Pad IC1-1(0.165mm,105.968mm) on Bottom Layer And Track (-0.83mm,107.34mm)(0.77mm,107.34mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.203mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (10.37mm,71.32mm)(13.094mm,71.32mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (12.834mm,70.901mm)(12.937mm,71.003mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (13.094mm,71.32mm)(13.177mm,71.404mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (15.141mm,72.033mm)(15.16mm,72.031mm) on Top Layer 
+   Violation between Clearance Constraint: (0.304mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (16.011mm,71.971mm)(16.011mm,74.296mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (16.521mm,71.51mm)(21.533mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (16.853mm,71.025mm)(16.977mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.238mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (16.977mm,70.901mm)(34.265mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.238mm < 0.35mm) Between Hole of Pad K1-(14.906mm,69.676mm) on Multi-Layer And Track (9.398mm,70.901mm)(12.834mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K1-(19.906mm,69.676mm) on Multi-Layer And Track (16.977mm,70.901mm)(34.265mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Hole of Pad K1-(9.906mm,69.676mm) on Multi-Layer And Track (9.028mm,70.898mm)(9.396mm,70.898mm) on Top Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Hole of Pad K1-(9.906mm,69.676mm) on Multi-Layer And Track (9.396mm,70.898mm)(9.398mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K1-(9.906mm,69.676mm) on Multi-Layer And Track (9.398mm,70.901mm)(12.834mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K10-(98.249mm,50.626mm) on Multi-Layer And Track (98.249mm,53.07mm)(98.83mm,53.07mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.268mm < 0.35mm) Between Hole of Pad K10-(98.249mm,50.626mm) on Multi-Layer And Track (98.83mm,53.07mm)(98.955mm,53.195mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.212mm < 0.35mm) Between Pad K10-BR1(102.059mm,55.706mm) on Multi-Layer And Track (100.562mm,55.246mm)(100.855mm,55.539mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad K10-BR1(102.059mm,55.706mm) on Multi-Layer And Track (100.855mm,55.539mm)(100.855mm,56.33mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.218mm < 0.35mm) Between Pad K10-BR2(94.439mm,55.706mm) on Multi-Layer And Track (95.72mm,55.29mm)(97.025mm,55.29mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.35mm) Between Hole of Pad K11-(22.049mm,31.576mm) on Multi-Layer And Track (23.155mm,34.043mm)(23.155mm,33.872mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K11-(22.049mm,31.576mm) on Multi-Layer And Track (23.447mm,33.58mm)(23.447mm,33.58mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K11-(22.049mm,31.576mm) on Multi-Layer And Track (23.73mm,33.35mm)(28.617mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K11-(22.049mm,31.576mm) on Multi-Layer And Track (5.23mm,33.35mm)(20.369mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.215mm < 0.35mm) Between Pad K11-BR1(25.859mm,36.656mm) on Multi-Layer And Track (24.336mm,36.196mm)(24.649mm,36.509mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K11-BR1(25.859mm,36.656mm) on Multi-Layer And Track (24.649mm,36.509mm)(24.649mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K12-(50.624mm,31.576mm) on Multi-Layer And Track (30.721mm,33.35mm)(48.944mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.22mm < 0.35mm) Between Hole of Pad K12-(50.624mm,31.576mm) on Multi-Layer And Track (51.55mm,33.86mm)(51.73mm,34.04mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K12-(50.624mm,31.576mm) on Multi-Layer And Track (52.305mm,33.35mm)(57.192mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Pad K12-BR1(54.434mm,36.656mm) on Multi-Layer And Track (52.926mm,36.196mm)(53.224mm,36.494mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.251mm < 0.35mm) Between Pad K12-BR2(46.814mm,36.656mm) on Multi-Layer And Track (48.116mm,36.196mm)(49.444mm,36.196mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.276mm < 0.35mm) Between Pad K12-BR2(46.814mm,36.656mm) on Multi-Layer And Via (48.116mm,36.196mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K13-(69.674mm,31.576mm) on Multi-Layer And Track (59.296mm,33.35mm)(67.994mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K13-(69.674mm,31.576mm) on Multi-Layer And Track (70.78mm,33.814mm)(70.91mm,33.684mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.253mm < 0.35mm) Between Hole of Pad K13-(69.674mm,31.576mm) on Multi-Layer And Track (70.78mm,34.021mm)(70.78mm,33.814mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Pad K13-BR1(73.484mm,36.656mm) on Multi-Layer And Track (71.981mm,36.196mm)(72.274mm,36.489mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K13-BR1(73.484mm,36.656mm) on Multi-Layer And Track (72.274mm,36.489mm)(72.274mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad K13-BR2(65.864mm,36.656mm) on Multi-Layer And Track (67.111mm,36.196mm)(68.494mm,36.196mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Pad K13-BR2(65.864mm,36.656mm) on Multi-Layer And Via (67.111mm,36.196mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer And Track (78.346mm,33.35mm)(87.044mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.208mm < 0.35mm) Between Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer And Track (89.83mm,33.764mm)(89.83mm,36.196mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K14-(88.724mm,31.576mm) on Multi-Layer And Track (90.405mm,33.35mm)(95.292mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K14-BR1(92.534mm,36.656mm) on Multi-Layer And Track (91.324mm,36.494mm)(91.324mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad K14-BR2(84.914mm,36.656mm) on Multi-Layer And Track (86.161mm,36.196mm)(87.544mm,36.196mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Pad K14-BR2(84.914mm,36.656mm) on Multi-Layer And Via (86.161mm,36.196mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer And Track (107.774mm,34.019mm)(108.587mm,34.019mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.332mm < 0.35mm) Between Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer And Track (108.587mm,34.019mm)(108.88mm,34.312mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K15-(107.774mm,31.576mm) on Multi-Layer And Track (97.396mm,33.35mm)(106.094mm,33.35mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Pad K15-BR1(111.584mm,36.656mm) on Multi-Layer And Track (110.081mm,36.196mm)(110.374mm,36.489mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K15-BR1(111.584mm,36.656mm) on Multi-Layer And Track (110.374mm,36.489mm)(110.374mm,38.446mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad K15-BR2(103.964mm,36.656mm) on Multi-Layer And Track (105.211mm,36.196mm)(106.594mm,36.196mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Pad K15-BR2(103.964mm,36.656mm) on Multi-Layer And Via (105.211mm,36.196mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.306mm < 0.35mm) Between Hole of Pad K16-(17.287mm,12.526mm) on Multi-Layer And Track (18.393mm,14.994mm)(18.393mm,14.824mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K16-(17.287mm,12.526mm) on Multi-Layer And Track (18.687mm,14.53mm)(18.687mm,14.53mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K16-(17.287mm,12.526mm) on Multi-Layer And Track (19.009mm,14.26mm)(23.813mm,14.26mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.213mm < 0.35mm) Between Pad K16-BR1(21.097mm,17.606mm) on Multi-Layer And Track (19.556mm,17.146mm)(19.887mm,17.477mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K16-BR1(21.097mm,17.606mm) on Multi-Layer And Track (19.887mm,17.477mm)(19.887mm,19.396mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Pad K16-BR2(13.477mm,17.606mm) on Multi-Layer And Via (14.724mm,17.146mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K17-(45.862mm,12.526mm) on Multi-Layer And Track (46.967mm,14.727mm)(47.011mm,14.683mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.219mm < 0.35mm) Between Hole of Pad K17-(45.862mm,12.526mm) on Multi-Layer And Track (46.967mm,14.887mm)(46.967mm,14.727mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K17-(45.862mm,12.526mm) on Multi-Layer And Track (47.011mm,14.683mm)(47.011mm,14.683mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K17-(45.862mm,12.526mm) on Multi-Layer And Track (47.584mm,14.26mm)(52.388mm,14.26mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.218mm < 0.35mm) Between Pad K17-BR1(49.672mm,17.606mm) on Multi-Layer And Track (48.169mm,17.146mm)(48.462mm,17.439mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K17-BR1(49.672mm,17.606mm) on Multi-Layer And Track (48.462mm,17.439mm)(48.462mm,19.396mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Pad K17-BR2(42.052mm,17.606mm) on Multi-Layer And Via (43.298mm,17.146mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer And Track (70.789mm,14.26mm)(87.002mm,14.26mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.325mm < 0.35mm) Between Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer And Track (89.516mm,14.97mm)(89.83mm,15.284mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K18-(88.724mm,12.526mm) on Multi-Layer And Track (90.446mm,14.26mm)(95.251mm,14.26mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.212mm < 0.35mm) Between Pad K18-BR1(92.534mm,17.606mm) on Multi-Layer And Track (91.037mm,17.146mm)(91.33mm,17.439mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad K18-BR1(92.534mm,17.606mm) on Multi-Layer And Track (91.33mm,17.439mm)(91.33mm,19.39mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad K18-BR2(84.914mm,17.606mm) on Multi-Layer And Track (86.161mm,17.146mm)(87.544mm,17.146mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Pad K18-BR2(84.914mm,17.606mm) on Multi-Layer And Via (86.161mm,17.146mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K1-BR1(18.716mm,74.756mm) on Multi-Layer And Track (17.09mm,74.31mm)(17.506mm,74.726mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K1-BR1(18.716mm,74.756mm) on Multi-Layer And Track (17.506mm,74.726mm)(17.506mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.226mm < 0.35mm) Between Pad K1-BR2(11.096mm,74.756mm) on Multi-Layer And Track (12.36mm,74.27mm)(12.37mm,74.28mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.231mm < 0.35mm) Between Pad K1-BR2(11.096mm,74.756mm) on Multi-Layer And Track (12.37mm,74.28mm)(13.465mm,74.28mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.251mm < 0.35mm) Between Pad K1-BR2(11.096mm,74.756mm) on Multi-Layer And Via (12.36mm,74.27mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(31.337mm,69.676mm) on Multi-Layer And Track (16.977mm,70.901mm)(34.265mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(33.797mm,64.596mm) on Multi-Layer And Track (30.65mm,65.99mm)(32.543mm,65.99mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(33.797mm,64.596mm) on Multi-Layer And Track (35.05mm,65.99mm)(38.644mm,65.99mm) on Top Layer 
+   Violation between Clearance Constraint: (0.238mm < 0.35mm) Between Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer And Track (16.977mm,70.901mm)(34.265mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer And Track (23.518mm,71.51mm)(34.722mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.269mm < 0.35mm) Between Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer And Track (37.442mm,71.932mm)(37.442mm,74.296mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.212mm < 0.35mm) Between Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer And Track (37.4mm,71.89mm)(37.442mm,71.932mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.212mm < 0.35mm) Between Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer And Track (37.4mm,71.89mm)(37.4mm,71.89mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer And Track (37.952mm,71.51mm)(42.965mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer And Track (38.284mm,71.025mm)(38.408mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.238mm < 0.35mm) Between Hole of Pad K2-(36.337mm,69.676mm) on Multi-Layer And Track (38.408mm,70.901mm)(40.829mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.214mm < 0.35mm) Between Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer And Track (35.05mm,65.99mm)(38.644mm,65.99mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer And Track (38.644mm,65.99mm)(38.747mm,65.887mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer And Track (38.747mm,65.887mm)(38.753mm,65.881mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer And Track (41.546mm,65.887mm)(41.649mm,65.99mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer And Track (41.54mm,65.881mm)(41.546mm,65.887mm) on Top Layer 
+   Violation between Clearance Constraint: (0.214mm < 0.35mm) Between Hole of Pad K2-(40.147mm,67.136mm) on Multi-Layer And Track (41.649mm,65.99mm)(51.593mm,65.99mm) on Top Layer 
+   Violation between Clearance Constraint: (0.301mm < 0.35mm) Between Hole of Pad K2-(41.337mm,69.676mm) on Multi-Layer And Track (38.408mm,70.901mm)(40.829mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K2-(41.337mm,69.676mm) on Multi-Layer And Track (40.829mm,70.901mm)(53.17mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Pad K2-BR1(40.147mm,74.756mm) on Multi-Layer And Track (38.644mm,74.296mm)(38.937mm,74.589mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K2-BR1(40.147mm,74.756mm) on Multi-Layer And Track (38.937mm,74.589mm)(38.937mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Pad K2-BR2(32.527mm,74.756mm) on Multi-Layer And Via (33.789mm,74.341mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(50.387mm,69.676mm) on Multi-Layer And Track (40.829mm,70.901mm)(53.17mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(52.847mm,64.596mm) on Multi-Layer And Track (41.649mm,65.99mm)(51.593mm,65.99mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(52.847mm,64.596mm) on Multi-Layer And Track (54.031mm,66.049mm)(54.058mm,66.027mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(52.847mm,64.596mm) on Multi-Layer And Track (54.058mm,66.027mm)(54.081mm,66.007mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer And Track (44.949mm,71.51mm)(53.772mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer And Track (53.315mm,70.901mm)(53.418mm,71.003mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer And Track (53.418mm,71.003mm)(53.439mm,71.025mm) on Top Layer 
+   Violation between Clearance Constraint: (0.202mm < 0.35mm) Between Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer And Track (56.492mm,71.857mm)(56.492mm,74.296mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer And Track (57.002mm,71.51mm)(62.015mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.239mm < 0.35mm) Between Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer And Track (57.433mm,70.944mm)(57.513mm,70.9mm) on Top Layer 
+   Violation between Clearance Constraint: (0.284mm < 0.35mm) Between Hole of Pad K3-(55.387mm,69.676mm) on Multi-Layer And Track (57.513mm,70.9mm)(57.604mm,70.9mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(59.197mm,67.136mm) on Multi-Layer And Track (57.761mm,65.92mm)(57.864mm,65.817mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(59.197mm,67.136mm) on Multi-Layer And Track (60.53mm,65.817mm)(70.467mm,65.817mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K3-(60.387mm,69.676mm) on Multi-Layer And Track (59.879mm,70.901mm)(72.22mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.301mm < 0.35mm) Between Hole of Pad K3-(60.387mm,69.676mm) on Multi-Layer And Track (59.879mm,70.9mm)(59.879mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Pad K3-BR1(59.197mm,74.756mm) on Multi-Layer And Track (57.694mm,74.296mm)(57.987mm,74.589mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K3-BR1(59.197mm,74.756mm) on Multi-Layer And Track (57.987mm,74.589mm)(57.987mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.221mm < 0.35mm) Between Pad K3-BR2(51.577mm,74.756mm) on Multi-Layer And Track (52.846mm,74.296mm)(54.206mm,74.296mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Pad K3-BR2(51.577mm,74.756mm) on Multi-Layer And Track (52.84mm,74.29mm)(52.846mm,74.296mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.242mm < 0.35mm) Between Pad K3-BR2(51.577mm,74.756mm) on Multi-Layer And Via (52.84mm,74.29mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(69.437mm,69.676mm) on Multi-Layer And Track (59.879mm,70.901mm)(72.22mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Hole of Pad K4-(71.897mm,64.596mm) on Multi-Layer And Track (60.53mm,65.817mm)(70.467mm,65.817mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(71.897mm,64.596mm) on Multi-Layer And Track (70.467mm,65.817mm)(70.569mm,65.919mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(71.897mm,64.596mm) on Multi-Layer And Track (73.226mm,65.918mm)(76.812mm,65.918mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(74.437mm,69.676mm) on Multi-Layer And Track (63.999mm,71.51mm)(72.822mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.284mm < 0.35mm) Between Hole of Pad K4-(74.437mm,69.676mm) on Multi-Layer And Track (72.22mm,70.901mm)(72.312mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(74.437mm,69.676mm) on Multi-Layer And Track (72.312mm,70.901mm)(72.762mm,71.351mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(74.437mm,69.676mm) on Multi-Layer And Track (75.975mm,71.477mm)(76.653mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(74.437mm,69.676mm) on Multi-Layer And Track (76.052mm,71.51mm)(80.844mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Hole of Pad K4-(78.247mm,67.136mm) on Multi-Layer And Track (73.226mm,65.918mm)(76.812mm,65.918mm) on Top Layer 
+   Violation between Clearance Constraint: (0.315mm < 0.35mm) Between Hole of Pad K4-(78.247mm,67.136mm) on Multi-Layer And Track (76.796mm,65.146mm)(84.086mm,65.146mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(78.247mm,67.136mm) on Multi-Layer And Track (76.812mm,65.918mm)(76.915mm,65.816mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(78.247mm,67.136mm) on Multi-Layer And Track (79.579mm,65.816mm)(79.681mm,65.918mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K4-(79.437mm,69.676mm) on Multi-Layer And Track (76.653mm,70.901mm)(91.27mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K4-BR1(78.247mm,74.756mm) on Multi-Layer And Track (77.037mm,74.589mm)(77.037mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.238mm < 0.35mm) Between Pad K4-BR2(70.627mm,74.756mm) on Multi-Layer And Track (71.914mm,74.296mm)(73.256mm,74.296mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.263mm < 0.35mm) Between Pad K4-BR2(70.627mm,74.756mm) on Multi-Layer And Via (71.914mm,74.296mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K5-(88.487mm,69.676mm) on Multi-Layer And Track (76.653mm,70.901mm)(91.27mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer And Track (82.828mm,71.51mm)(91.872mm,71.51mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.316mm < 0.35mm) Between Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer And Track (94.25mm,72.12mm)(94.618mm,72.12mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K5-(93.487mm,69.676mm) on Multi-Layer And Track (95.025mm,71.477mm)(95.703mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K5-(97.297mm,67.136mm) on Multi-Layer And Track (95.864mm,65.917mm)(95.966mm,65.815mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K5-(97.297mm,67.136mm) on Multi-Layer And Track (98.628mm,65.815mm)(98.73mm,65.917mm) on Top Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Hole of Pad K5-(97.297mm,67.136mm) on Multi-Layer And Track (98.73mm,65.917mm)(106.153mm,65.917mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K5-(98.487mm,69.676mm) on Multi-Layer And Track (95.703mm,70.901mm)(102.279mm,70.901mm) on Top Layer 
+   Violation between Clearance Constraint: (0.213mm < 0.35mm) Between Pad K5-BR1(97.297mm,74.756mm) on Multi-Layer And Track (95.756mm,74.296mm)(96.087mm,74.627mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K5-BR1(97.297mm,74.756mm) on Multi-Layer And Track (96.087mm,74.627mm)(96.087mm,76.546mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.221mm < 0.35mm) Between Pad K5-BR2(89.677mm,74.756mm) on Multi-Layer And Track (90.94mm,74.28mm)(90.956mm,74.296mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.23mm < 0.35mm) Between Pad K5-BR2(89.677mm,74.756mm) on Multi-Layer And Track (90.956mm,74.296mm)(92.306mm,74.296mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.35mm) Between Pad K5-BR2(89.677mm,74.756mm) on Multi-Layer And Via (90.94mm,74.28mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K6-(17.287mm,50.626mm) on Multi-Layer And Track (18.781mm,52.56mm)(24.194mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K6-(17.287mm,50.626mm) on Multi-Layer And Track (5.23mm,52.56mm)(15.793mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.216mm < 0.35mm) Between Pad K6-BR1(21.097mm,55.706mm) on Multi-Layer And Track (19.586mm,55.246mm)(19.887mm,55.547mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K6-BR1(21.097mm,55.706mm) on Multi-Layer And Track (19.887mm,55.547mm)(19.887mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.295mm < 0.35mm) Between Pad K6-BR2(13.477mm,55.706mm) on Multi-Layer And Track (14.8mm,55.18mm)(15.847mm,55.18mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.32mm < 0.35mm) Between Pad K6-BR2(13.477mm,55.706mm) on Multi-Layer And Via (14.8mm,55.18mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.201mm < 0.35mm) Between Hole of Pad K7-(41.099mm,50.626mm) on Multi-Layer And Track (42.205mm,52.807mm)(42.205mm,55.246mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K7-(41.099mm,50.626mm) on Multi-Layer And Track (42.593mm,52.56mm)(47.827mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Pad K7-BR1(44.909mm,55.706mm) on Multi-Layer And Track (43.406mm,55.246mm)(43.699mm,55.539mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K7-BR1(44.909mm,55.706mm) on Multi-Layer And Track (43.699mm,55.539mm)(43.699mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad K7-BR2(37.289mm,55.706mm) on Multi-Layer And Track (38.536mm,55.246mm)(39.919mm,55.246mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K8-(60.149mm,50.626mm) on Multi-Layer And Track (61.255mm,52.857mm)(61.367mm,52.744mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.35mm) Between Hole of Pad K8-(60.149mm,50.626mm) on Multi-Layer And Track (61.255mm,53.06mm)(61.255mm,52.857mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K8-(60.149mm,50.626mm) on Multi-Layer And Track (61.643mm,52.56mm)(66.877mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Pad K8-BR1(63.959mm,55.706mm) on Multi-Layer And Track (62.456mm,55.246mm)(62.749mm,55.539mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.206mm < 0.35mm) Between Pad K8-BR1(63.959mm,55.706mm) on Multi-Layer And Track (62.749mm,55.539mm)(62.749mm,57.496mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K9-(79.199mm,50.626mm) on Multi-Layer And Track (68.661mm,52.56mm)(77.705mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K9-(79.199mm,50.626mm) on Multi-Layer And Track (80.236mm,52.839mm)(80.236mm,52.839mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K9-(79.199mm,50.626mm) on Multi-Layer And Track (80.236mm,52.839mm)(80.305mm,52.908mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.292mm < 0.35mm) Between Hole of Pad K9-(79.199mm,50.626mm) on Multi-Layer And Track (80.305mm,52.908mm)(80.305mm,55.246mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Hole of Pad K9-(79.199mm,50.626mm) on Multi-Layer And Track (80.693mm,52.56mm)(85.927mm,52.56mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.221mm < 0.35mm) Between Pad K9-BR2(75.389mm,55.706mm) on Multi-Layer And Track (76.66mm,55.25mm)(77.951mm,55.25mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.35mm) Between Pad K9-BR2(75.389mm,55.706mm) on Multi-Layer And Via (76.66mm,55.25mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.261mm < 0.35mm) Between Pad R11-2(-1.92mm,104.69mm) on Bottom Layer And Track (-3.13mm,103.55mm)(-3.13mm,106.913mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Pad U2-1(118.435mm,68.155mm) on Bottom Layer And Track (116.51mm,67.48mm)(118.41mm,67.48mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.188mm < 0.35mm) Between Pad U2-11(118.435mm,61.655mm) on Bottom Layer And Track (116.842mm,60.992mm)(118.422mm,60.992mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-15(111.185mm,62.305mm) on Bottom Layer And Track (109.075mm,62.955mm)(111.185mm,62.955mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-17(111.185mm,63.605mm) on Bottom Layer And Track (109.075mm,62.955mm)(111.185mm,62.955mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-17(111.185mm,63.605mm) on Bottom Layer And Track (109.44mm,64.255mm)(111.185mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-18(111.185mm,64.255mm) on Bottom Layer And Track (108.915mm,64.905mm)(111.185mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-19(111.185mm,64.905mm) on Bottom Layer And Track (109.44mm,64.255mm)(111.185mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-19(111.185mm,64.905mm) on Bottom Layer And Track (109.515mm,65.555mm)(111.185mm,65.555mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.248mm < 0.35mm) Between Pad U2-2(118.435mm,67.505mm) on Bottom Layer And Track (118.435mm,68.155mm)(118.437mm,68.152mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.248mm < 0.35mm) Between Pad U2-2(118.435mm,67.505mm) on Bottom Layer And Track (118.437mm,68.152mm)(120.348mm,68.152mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-20(111.185mm,65.555mm) on Bottom Layer And Track (108.915mm,64.905mm)(111.185mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.175mm < 0.35mm) Between Pad U2-20(111.185mm,65.555mm) on Bottom Layer And Track (111.185mm,66.205mm)(113.341mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-21(111.185mm,66.205mm) on Bottom Layer And Track (109.515mm,65.555mm)(111.185mm,65.555mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.298mm < 0.35mm) Between Pad U2-21(111.185mm,66.205mm) on Bottom Layer And Track (111.163mm,66.878mm)(111.185mm,66.855mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.298mm < 0.35mm) Between Pad U2-22(111.185mm,66.855mm) on Bottom Layer And Track (109.836mm,67.505mm)(111.185mm,67.505mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.175mm < 0.35mm) Between Pad U2-22(111.185mm,66.855mm) on Bottom Layer And Track (111.185mm,66.205mm)(113.341mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.275mm < 0.35mm) Between Pad U2-23(111.185mm,67.505mm) on Bottom Layer And Track (111.163mm,66.878mm)(111.185mm,66.855mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.298mm < 0.35mm) Between Pad U2-24(111.185mm,68.155mm) on Bottom Layer And Track (109.836mm,67.505mm)(111.185mm,67.505mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-3(118.435mm,66.855mm) on Bottom Layer And Track (118.435mm,66.205mm)(119.435mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.216mm < 0.35mm) Between Pad U2-4(118.435mm,66.205mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.175mm < 0.35mm) Between Pad U2-4(118.435mm,66.205mm) on Bottom Layer And Track (116.803mm,66.855mm)(118.435mm,66.855mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-5(118.435mm,65.555mm) on Bottom Layer And Track (118.435mm,64.905mm)(120.277mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-5(118.435mm,65.555mm) on Bottom Layer And Track (118.435mm,66.205mm)(119.435mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.216mm < 0.35mm) Between Pad U2-6(118.435mm,64.905mm) on Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-6(118.435mm,64.905mm) on Bottom Layer And Track (118.435mm,64.255mm)(119.435mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-7(118.435mm,64.255mm) on Bottom Layer And Track (118.435mm,64.905mm)(120.277mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.35mm) Between Pad U2-8(118.435mm,63.605mm) on Bottom Layer And Track (118.435mm,64.255mm)(119.435mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.22mm < 0.35mm) Between Pad USB1-S1(14.32mm,111.5mm) on Multi-Layer And Track (12.95mm,112.97mm)(15.97mm,112.97mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.21mm < 0.35mm) Between Pad USB1-S1(14.32mm,111.5mm) on Multi-Layer And Track (9.62mm,110.04mm)(18.61mm,110.04mm) on Top Layer 
+   Violation between Clearance Constraint: (0.33mm < 0.35mm) Between Pad USB1-S2(5.68mm,111.5mm) on Multi-Layer And Track (1.446mm,105.286mm)(6.23mm,110.07mm) on Top Layer 
+   Violation between Clearance Constraint: (0.228mm < 0.35mm) Between Region (0 hole(s)) Bottom Layer And Region (0 hole(s)) Bottom Layer 
+   Violation between Clearance Constraint: (0.264mm < 0.35mm) Between Region (0 hole(s)) Bottom Layer And Track (109.44mm,63.605mm)(111.185mm,63.605mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.264mm < 0.35mm) Between Region (0 hole(s)) Bottom Layer And Track (118.435mm,64.905mm)(120.277mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.264mm < 0.35mm) Between Region (0 hole(s)) Bottom Layer And Track (118.435mm,66.205mm)(119.435mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.292mm < 0.35mm) Between Region (0 hole(s)) Bottom Layer And Via (120.76mm,64.705mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.293mm < 0.35mm) Between Region (0 hole(s)) Bottom Layer And Via (120.76mm,65.755mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.31mm < 0.35mm) Between Region (0 hole(s)) Top Layer And Track (108.11mm,68.03mm)(109.24mm,66.9mm) on Top Layer 
+   Violation between Clearance Constraint: (0.289mm < 0.35mm) Between Region (0 hole(s)) Top Layer And Track (118.15mm,63.145mm)(120.76mm,65.755mm) on Top Layer 
+   Violation between Clearance Constraint: (0.231mm < 0.35mm) Between Region (0 hole(s)) Top Layer And Via (120.76mm,63.655mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.209mm < 0.35mm) Between Track (1.446mm,105.286mm)(6.23mm,110.07mm) on Top Layer And Track (4.96mm,109.98mm)(4.96mm,110.212mm) on Top Layer 
+   Violation between Clearance Constraint: (0.234mm < 0.35mm) Between Track (1.446mm,105.286mm)(6.23mm,110.07mm) on Top Layer And Via (4.96mm,109.98mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.21mm < 0.35mm) Between Track (101.11mm,75.03mm)(107.02mm,69.12mm) on Top Layer And Via (107.02mm,70.16mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Track (106.735mm,63.505mm)(109.34mm,63.505mm) on Bottom Layer And Track (108.655mm,62.535mm)(109.075mm,62.955mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Track (106.735mm,63.505mm)(109.34mm,63.505mm) on Bottom Layer And Track (109.075mm,62.955mm)(111.185mm,62.955mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.247mm < 0.35mm) Between Track (107.875mm,66.255mm)(108.815mm,66.255mm) on Bottom Layer And Via (109.24mm,66.9mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Track (107.89mm,64.355mm)(109.34mm,64.355mm) on Bottom Layer And Track (108.447mm,65.373mm)(108.915mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Track (107.89mm,64.355mm)(109.34mm,64.355mm) on Bottom Layer And Track (108.915mm,64.905mm)(111.185mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.239mm < 0.35mm) Between Track (108.11mm,68.03mm)(109.24mm,66.9mm) on Top Layer And Via (109.27mm,67.95mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.345mm < 0.35mm) Between Track (108.447mm,65.373mm)(108.915mm,64.905mm) on Bottom Layer And Track (109.34mm,64.355mm)(109.44mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.261mm < 0.35mm) Between Track (108.655mm,62.535mm)(109.075mm,62.955mm) on Bottom Layer And Track (109.34mm,63.505mm)(109.44mm,63.605mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Track (108.74mm,61.605mm)(109.44mm,62.305mm) on Bottom Layer And Track (109.075mm,62.955mm)(111.185mm,62.955mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Track (108.815mm,66.255mm)(109.515mm,65.555mm) on Bottom Layer And Track (108.915mm,64.905mm)(111.185mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.247mm < 0.35mm) Between Track (108.815mm,66.255mm)(109.515mm,65.555mm) on Bottom Layer And Via (109.24mm,66.9mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Track (108.915mm,64.905mm)(111.185mm,64.905mm) on Bottom Layer And Track (109.34mm,64.355mm)(109.44mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Track (108.915mm,64.905mm)(111.185mm,64.905mm) on Bottom Layer And Track (109.44mm,64.255mm)(111.185mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Track (108.915mm,64.905mm)(111.185mm,64.905mm) on Bottom Layer And Track (109.515mm,65.555mm)(111.185mm,65.555mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.35mm) Between Track (109.075mm,62.955mm)(111.185mm,62.955mm) on Bottom Layer And Track (109.34mm,63.505mm)(109.44mm,63.605mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.296mm < 0.35mm) Between Track (109.262mm,66.878mm)(111.163mm,66.878mm) on Bottom Layer And Track (111.185mm,66.205mm)(113.341mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Track (109.34mm,63.505mm)(109.44mm,63.605mm) on Bottom Layer And Track (109.34mm,64.355mm)(109.44mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Track (109.34mm,63.505mm)(109.44mm,63.605mm) on Bottom Layer And Track (109.44mm,64.255mm)(111.185mm,64.255mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Track (109.515mm,65.555mm)(111.185mm,65.555mm) on Bottom Layer And Track (111.185mm,66.205mm)(113.341mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.273mm < 0.35mm) Between Track (111.163mm,66.878mm)(111.185mm,66.855mm) on Bottom Layer And Track (111.185mm,66.205mm)(113.341mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.248mm < 0.35mm) Between Track (116.51mm,67.48mm)(118.41mm,67.48mm) on Bottom Layer And Track (118.435mm,68.155mm)(118.437mm,68.152mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.248mm < 0.35mm) Between Track (116.51mm,67.48mm)(118.41mm,67.48mm) on Bottom Layer And Track (118.437mm,68.152mm)(120.348mm,68.152mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.225mm < 0.35mm) Between Track (116.803mm,66.855mm)(118.435mm,66.855mm) on Bottom Layer And Track (118.435mm,66.205mm)(119.435mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.35mm) Between Track (118.15mm,63.145mm)(120.76mm,65.755mm) on Top Layer And Via (120.76mm,64.705mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Track (118.435mm,64.255mm)(119.435mm,64.255mm) on Bottom Layer And Track (118.435mm,64.905mm)(120.277mm,64.905mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.3mm < 0.35mm) Between Track (118.435mm,65.555mm)(120.277mm,65.555mm) on Bottom Layer And Track (118.435mm,66.205mm)(119.435mm,66.205mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.346mm < 0.35mm) Between Track (4.42mm,81.11mm)(6.22mm,79.31mm) on Bottom Layer And Track (4.62mm,78.67mm)(4.62mm,79.82mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.35mm) Between Track (69.39mm,62.06mm)(101.26mm,62.06mm) on Bottom Layer And Via (87.34mm,62.89mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.324mm < 0.35mm) Between Track (7.07mm,76.04mm)(9.076mm,78.046mm) on Bottom Layer And Via (7.905mm,78.182mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.34mm < 0.35mm) Between Track (86.67mm,91.79mm)(97.43mm,91.79mm) on Top Layer And Via (88.25mm,92.73mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.29mm < 0.35mm) Between Track (86.67mm,91.79mm)(97.43mm,91.79mm) on Top Layer And Via (93.3mm,92.68mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.24mm < 0.35mm) Between Track (94.618mm,72.12mm)(101.54mm,72.12mm) on Bottom Layer And Via (97.33mm,72.96mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.291mm < 0.35mm) Between Via (9.58mm,109.05mm) from Top Layer to Bottom Layer And Via (9.62mm,110.04mm) from Top Layer to Bottom Layer 
+Rule Violations :436
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=0.75mm) (InNetClass('VCC'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.2mm) (Max=0.5mm) (Preferred=0.35mm) (InNetClass('SIGNAL'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=0.75mm) (InNetClass('GND'))
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (InNetClass('GND'))
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+   Violation between Hole Size Constraint: (4.4mm > 2.54mm) Pad ENC1-3(86.3mm,106mm) on Multi-Layer Actual Slot Hole Height = 4.4mm
+   Violation between Hole Size Constraint: (4.4mm > 2.54mm) Pad ENC1-4(97.7mm,106mm) on Multi-Layer Actual Slot Hole Height = 4.4mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-2(0mm,10mm) on Multi-Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-2(0mm,72mm) on Multi-Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-2(120.301mm,10mm) on Multi-Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-2(120.301mm,72mm) on Multi-Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K1-(12.366mm,64.596mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K1-(14.906mm,69.676mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K1-(18.716mm,67.136mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K10-(102.059mm,48.086mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K10-(95.709mm,45.546mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K10-(98.249mm,50.626mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K11-(19.509mm,26.496mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K11-(22.049mm,31.576mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K11-(25.859mm,29.036mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K12-(48.084mm,26.496mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K12-(50.624mm,31.576mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K12-(54.434mm,29.036mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K13-(67.134mm,26.496mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K13-(69.674mm,31.576mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K13-(73.484mm,29.036mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K14-(86.184mm,26.496mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K14-(88.724mm,31.576mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K14-(92.534mm,29.036mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K15-(105.234mm,26.496mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K15-(107.774mm,31.576mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K15-(111.584mm,29.036mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K16-(14.747mm,7.446mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K16-(17.287mm,12.526mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K16-(21.097mm,9.986mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K17-(43.322mm,7.446mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K17-(45.862mm,12.526mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K17-(49.672mm,9.986mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K18-(86.184mm,7.446mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K18-(88.724mm,12.526mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K18-(92.534mm,9.986mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K2-(33.797mm,64.596mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K2-(36.337mm,69.676mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K2-(40.147mm,67.136mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K3-(52.847mm,64.596mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K3-(55.387mm,69.676mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K3-(59.197mm,67.136mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K4-(71.897mm,64.596mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K4-(74.437mm,69.676mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K4-(78.247mm,67.136mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K5-(90.947mm,64.596mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K5-(93.487mm,69.676mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K5-(97.297mm,67.136mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K6-(14.747mm,45.546mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K6-(17.287mm,50.626mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K6-(21.097mm,48.086mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K7-(38.559mm,45.546mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K7-(41.099mm,50.626mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K7-(44.909mm,48.086mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K8-(57.609mm,45.546mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K8-(60.149mm,50.626mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K8-(63.959mm,48.086mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K9-(76.659mm,45.546mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.988mm > 2.54mm) Pad K9-(79.199mm,50.626mm) on Multi-Layer Actual Hole Size = 3.988mm
+   Violation between Hole Size Constraint: (3mm > 2.54mm) Pad K9-(83.009mm,48.086mm) on Multi-Layer Actual Hole Size = 3mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Via (0mm,0mm) from Top Layer to Bottom Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Via (0mm,113mm) from Top Layer to Bottom Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Via (120.301mm,0mm) from Top Layer to Bottom Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Via (120.301mm,113mm) from Top Layer to Bottom Layer Actual Hole Size = 3.2mm
+Rule Violations :64
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 500
+Waived Violations : 0
+Time Elapsed        : 00:00:02

@@ -1,0 +1,3 @@
+Record=TopLevelDocument|FileName=LED.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=LED.SchDoc|FileName=MCU.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=LED.SchDoc|FileName=SWITCH_KEY.SchDoc|SheetNumber=2
